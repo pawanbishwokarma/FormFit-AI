@@ -1,0 +1,51 @@
+source,model,seed,fold,participant,n,classes_present,accuracy
+Supplied angles,Majority baseline,42,1,S01,44,3,0.5454545454545454
+Supplied angles,Majority baseline,42,2,S02,11,1,1.0
+Supplied angles,Majority baseline,42,3,S03,12,3,0.6666666666666666
+Supplied angles,Majority baseline,42,4,S05,30,3,0.3333333333333333
+Supplied angles,Majority baseline,42,5,S06,30,3,0.3333333333333333
+Supplied angles,Geometric rule tree,42,1,S01,44,3,0.75
+Supplied angles,Geometric rule tree,42,2,S02,11,1,0.7272727272727273
+Supplied angles,Geometric rule tree,42,3,S03,12,3,0.8333333333333334
+Supplied angles,Geometric rule tree,42,4,S05,30,3,0.7
+Supplied angles,Geometric rule tree,42,5,S06,30,3,0.8
+Supplied angles,Random Forest,42,1,S01,44,3,0.7954545454545454
+Supplied angles,Random Forest,42,2,S02,11,1,0.9090909090909091
+Supplied angles,Random Forest,42,3,S03,12,3,0.5
+Supplied angles,Random Forest,42,4,S05,30,3,0.6
+Supplied angles,Random Forest,42,5,S06,30,3,0.7
+Supplied angles,Random Forest,123,1,S01,44,3,0.8181818181818182
+Supplied angles,Random Forest,123,2,S02,11,1,0.8181818181818182
+Supplied angles,Random Forest,123,3,S03,12,3,0.5
+Supplied angles,Random Forest,123,4,S05,30,3,0.5666666666666667
+Supplied angles,Random Forest,123,5,S06,30,3,0.7
+Supplied angles,Random Forest,2026,1,S01,44,3,0.8181818181818182
+Supplied angles,Random Forest,2026,2,S02,11,1,0.8181818181818182
+Supplied angles,Random Forest,2026,3,S03,12,3,0.5
+Supplied angles,Random Forest,2026,4,S05,30,3,0.5333333333333333
+Supplied angles,Random Forest,2026,5,S06,30,3,0.7
+YOLO26 angles,Majority baseline,42,1,S01,44,3,0.5454545454545454
+YOLO26 angles,Majority baseline,42,2,S02,11,1,1.0
+YOLO26 angles,Majority baseline,42,3,S03,12,3,0.6666666666666666
+YOLO26 angles,Majority baseline,42,4,S05,30,3,0.3333333333333333
+YOLO26 angles,Majority baseline,42,5,S06,30,3,0.3333333333333333
+YOLO26 angles,Geometric rule tree,42,1,S01,44,3,0.8636363636363636
+YOLO26 angles,Geometric rule tree,42,2,S02,11,1,0.8181818181818182
+YOLO26 angles,Geometric rule tree,42,3,S03,12,3,0.5
+YOLO26 angles,Geometric rule tree,42,4,S05,30,3,0.9
+YOLO26 angles,Geometric rule tree,42,5,S06,30,3,0.8333333333333334
+YOLO26 angles,Random Forest,42,1,S01,44,3,0.8636363636363636
+YOLO26 angles,Random Forest,42,2,S02,11,1,1.0
+YOLO26 angles,Random Forest,42,3,S03,12,3,0.4166666666666667
+YOLO26 angles,Random Forest,42,4,S05,30,3,0.8
+YOLO26 angles,Random Forest,42,5,S06,30,3,0.8
+YOLO26 angles,Random Forest,123,1,S01,44,3,0.8863636363636364
+YOLO26 angles,Random Forest,123,2,S02,11,1,1.0
+YOLO26 angles,Random Forest,123,3,S03,12,3,0.5833333333333334
+YOLO26 angles,Random Forest,123,4,S05,30,3,0.8
+YOLO26 angles,Random Forest,123,5,S06,30,3,0.7
+YOLO26 angles,Random Forest,2026,1,S01,44,3,0.8636363636363636
+YOLO26 angles,Random Forest,2026,2,S02,11,1,1.0
+YOLO26 angles,Random Forest,2026,3,S03,12,3,0.5
+YOLO26 angles,Random Forest,2026,4,S05,30,3,0.8
+YOLO26 angles,Random Forest,2026,5,S06,30,3,0.7666666666666667

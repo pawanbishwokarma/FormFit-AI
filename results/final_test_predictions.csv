@@ -1,0 +1,421 @@
+video,participant,actual,predicted,max_model_probability,source,model
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R11.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R12.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R13.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R14.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R15.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R16.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R17.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R18.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R19.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S07_R20.mp4,S07,Correct Technique,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R01.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R02.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R03.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R04.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R05.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R06.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R07.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R08.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R09.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S04_R10.mp4,S04,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R11.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R12.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R13.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R14.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R15.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R16.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R17.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R18.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R19.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+PB_S07_R20.mp4,S07,Rounded Back,Correct Technique,1.0,Supplied angles,Majority baseline
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,0.8382126348228043,Supplied angles,Geometric rule tree
+GB_S07_R11.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R12.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R13.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R14.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R15.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R16.mp4,S07,Correct Technique,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+GB_S07_R17.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R18.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R19.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+GB_S07_R20.mp4,S07,Correct Technique,Knees Beyond Toes,0.8648363252375922,Supplied angles,Geometric rule tree
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,1.0,Supplied angles,Geometric rule tree
+PB_S04_R01.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R02.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R03.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R04.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R05.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R06.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R07.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R08.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R09.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S04_R10.mp4,S04,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R11.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R12.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R13.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R14.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R15.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R16.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R17.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R18.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R19.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+PB_S07_R20.mp4,S07,Rounded Back,Rounded Back,0.8691875319366381,Supplied angles,Geometric rule tree
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,0.8403627906809477,Supplied angles,Random Forest
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,0.8400561961924526,Supplied angles,Random Forest
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,0.8906212180190103,Supplied angles,Random Forest
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,0.984404110058015,Supplied angles,Random Forest
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,0.920712206211502,Supplied angles,Random Forest
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,0.844263820556659,Supplied angles,Random Forest
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,0.9589199162818938,Supplied angles,Random Forest
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,0.7984392025256238,Supplied angles,Random Forest
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,0.5692810679561113,Supplied angles,Random Forest
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,0.8304478328616852,Supplied angles,Random Forest
+GB_S07_R11.mp4,S07,Correct Technique,Knees Beyond Toes,0.809300718607764,Supplied angles,Random Forest
+GB_S07_R12.mp4,S07,Correct Technique,Knees Beyond Toes,0.8411448196109177,Supplied angles,Random Forest
+GB_S07_R13.mp4,S07,Correct Technique,Knees Beyond Toes,0.9573585357792971,Supplied angles,Random Forest
+GB_S07_R14.mp4,S07,Correct Technique,Knees Beyond Toes,0.8402007647961602,Supplied angles,Random Forest
+GB_S07_R15.mp4,S07,Correct Technique,Knees Beyond Toes,0.5854395974070375,Supplied angles,Random Forest
+GB_S07_R16.mp4,S07,Correct Technique,Knees Beyond Toes,0.8514661652606256,Supplied angles,Random Forest
+GB_S07_R17.mp4,S07,Correct Technique,Knees Beyond Toes,0.8032464780904166,Supplied angles,Random Forest
+GB_S07_R18.mp4,S07,Correct Technique,Knees Beyond Toes,0.8233127730636147,Supplied angles,Random Forest
+GB_S07_R19.mp4,S07,Correct Technique,Knees Beyond Toes,0.8254572259710861,Supplied angles,Random Forest
+GB_S07_R20.mp4,S07,Correct Technique,Knees Beyond Toes,0.597932313216399,Supplied angles,Random Forest
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9231793476514054,Supplied angles,Random Forest
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9302580951530709,Supplied angles,Random Forest
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9352580951530709,Supplied angles,Random Forest
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9252572386811826,Supplied angles,Random Forest
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9292651126969306,Supplied angles,Random Forest
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.8718692578101943,Supplied angles,Random Forest
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.936758095153071,Supplied angles,Random Forest
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.934758095153071,Supplied angles,Random Forest
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9612160691021967,Supplied angles,Random Forest
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.8216547464409217,Supplied angles,Random Forest
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9830449574299549,Supplied angles,Random Forest
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9642217503460275,Supplied angles,Random Forest
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9704145420261396,Supplied angles,Random Forest
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9914710733526731,Supplied angles,Random Forest
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9823406579488578,Supplied angles,Random Forest
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9863923258510077,Supplied angles,Random Forest
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9883923258510076,Supplied angles,Random Forest
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637408578156134,Supplied angles,Random Forest
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9597408578156134,Supplied angles,Random Forest
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9863923258510077,Supplied angles,Random Forest
+PB_S04_R01.mp4,S04,Rounded Back,Rounded Back,0.8429734791309577,Supplied angles,Random Forest
+PB_S04_R02.mp4,S04,Rounded Back,Rounded Back,0.8892507599108709,Supplied angles,Random Forest
+PB_S04_R03.mp4,S04,Rounded Back,Rounded Back,0.7719030106823079,Supplied angles,Random Forest
+PB_S04_R04.mp4,S04,Rounded Back,Rounded Back,0.5529140948034459,Supplied angles,Random Forest
+PB_S04_R05.mp4,S04,Rounded Back,Rounded Back,0.9649156157695596,Supplied angles,Random Forest
+PB_S04_R06.mp4,S04,Rounded Back,Rounded Back,0.7956047397799824,Supplied angles,Random Forest
+PB_S04_R07.mp4,S04,Rounded Back,Rounded Back,0.9520205000014189,Supplied angles,Random Forest
+PB_S04_R08.mp4,S04,Rounded Back,Rounded Back,0.8604585667214426,Supplied angles,Random Forest
+PB_S04_R09.mp4,S04,Rounded Back,Rounded Back,0.8194988942204893,Supplied angles,Random Forest
+PB_S04_R10.mp4,S04,Rounded Back,Rounded Back,0.7457981214453838,Supplied angles,Random Forest
+PB_S07_R11.mp4,S07,Rounded Back,Rounded Back,0.9860819175570639,Supplied angles,Random Forest
+PB_S07_R12.mp4,S07,Rounded Back,Rounded Back,0.96579858263009,Supplied angles,Random Forest
+PB_S07_R13.mp4,S07,Rounded Back,Rounded Back,0.885056574327499,Supplied angles,Random Forest
+PB_S07_R14.mp4,S07,Rounded Back,Rounded Back,0.9485245320779454,Supplied angles,Random Forest
+PB_S07_R15.mp4,S07,Rounded Back,Rounded Back,0.9215460939775233,Supplied angles,Random Forest
+PB_S07_R16.mp4,S07,Rounded Back,Rounded Back,0.9742899758990773,Supplied angles,Random Forest
+PB_S07_R17.mp4,S07,Rounded Back,Rounded Back,0.9648260381179063,Supplied angles,Random Forest
+PB_S07_R18.mp4,S07,Rounded Back,Rounded Back,0.9675138265073717,Supplied angles,Random Forest
+PB_S07_R19.mp4,S07,Rounded Back,Rounded Back,0.9632048249681687,Supplied angles,Random Forest
+PB_S07_R20.mp4,S07,Rounded Back,Rounded Back,0.9653712959734108,Supplied angles,Random Forest
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R11.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R12.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R13.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R14.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R15.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R16.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R17.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R18.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R19.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S07_R20.mp4,S07,Correct Technique,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R01.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R02.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R03.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R04.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R05.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R06.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R07.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R08.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R09.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S04_R10.mp4,S04,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R11.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R12.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R13.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R14.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R15.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R16.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R17.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R18.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R19.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+PB_S07_R20.mp4,S07,Rounded Back,Correct Technique,1.0,YOLO26 angles,Majority baseline
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S07_R11.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R12.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R13.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R14.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R15.mp4,S07,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S07_R16.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R17.mp4,S07,Correct Technique,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+GB_S07_R18.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R19.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+GB_S07_R20.mp4,S07,Correct Technique,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.5516637478108583,YOLO26 angles,Geometric rule tree
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.5516637478108583,YOLO26 angles,Geometric rule tree
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.5516637478108583,YOLO26 angles,Geometric rule tree
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.5516637478108583,YOLO26 angles,Geometric rule tree
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9637393767705384,YOLO26 angles,Geometric rule tree
+PB_S04_R01.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R02.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R03.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R04.mp4,S04,Rounded Back,Correct Technique,0.8433615116857286,YOLO26 angles,Geometric rule tree
+PB_S04_R05.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R06.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R07.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R08.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R09.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S04_R10.mp4,S04,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R11.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R12.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R13.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R14.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R15.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R16.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R17.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R18.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R19.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+PB_S07_R20.mp4,S07,Rounded Back,Rounded Back,1.0,YOLO26 angles,Geometric rule tree
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,0.8430853026616179,YOLO26 angles,Random Forest
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,0.952101730600046,YOLO26 angles,Random Forest
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,0.9758779149330423,YOLO26 angles,Random Forest
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,0.8169809212282294,YOLO26 angles,Random Forest
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,0.9350815843528588,YOLO26 angles,Random Forest
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,0.9646925597563786,YOLO26 angles,Random Forest
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,0.9141944822529601,YOLO26 angles,Random Forest
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,0.9122442837767166,YOLO26 angles,Random Forest
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,0.6146850784663621,YOLO26 angles,Random Forest
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,0.6936221635401936,YOLO26 angles,Random Forest
+GB_S07_R11.mp4,S07,Correct Technique,Correct Technique,0.556013829722814,YOLO26 angles,Random Forest
+GB_S07_R12.mp4,S07,Correct Technique,Correct Technique,0.5452908220188463,YOLO26 angles,Random Forest
+GB_S07_R13.mp4,S07,Correct Technique,Correct Technique,0.4824174489442374,YOLO26 angles,Random Forest
+GB_S07_R14.mp4,S07,Correct Technique,Correct Technique,0.5625130166989121,YOLO26 angles,Random Forest
+GB_S07_R15.mp4,S07,Correct Technique,Correct Technique,0.5932629461586589,YOLO26 angles,Random Forest
+GB_S07_R16.mp4,S07,Correct Technique,Correct Technique,0.5583008023837652,YOLO26 angles,Random Forest
+GB_S07_R17.mp4,S07,Correct Technique,Correct Technique,0.5823376185761787,YOLO26 angles,Random Forest
+GB_S07_R18.mp4,S07,Correct Technique,Correct Technique,0.6094526407156777,YOLO26 angles,Random Forest
+GB_S07_R19.mp4,S07,Correct Technique,Correct Technique,0.5378359092453961,YOLO26 angles,Random Forest
+GB_S07_R20.mp4,S07,Correct Technique,Correct Technique,0.5305986964882217,YOLO26 angles,Random Forest
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9481671747266878,YOLO26 angles,Random Forest
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.960601164665154,YOLO26 angles,Random Forest
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9714123565212238,YOLO26 angles,Random Forest
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9727009647983983,YOLO26 angles,Random Forest
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9676300913124809,YOLO26 angles,Random Forest
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9486383272916444,YOLO26 angles,Random Forest
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9821495209964107,YOLO26 angles,Random Forest
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9623907590038364,YOLO26 angles,Random Forest
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9600727341048012,YOLO26 angles,Random Forest
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.8023645342509992,YOLO26 angles,Random Forest
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9857415618002711,YOLO26 angles,Random Forest
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.7757921582334871,YOLO26 angles,Random Forest
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9930889302213236,YOLO26 angles,Random Forest
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.992770488447598,YOLO26 angles,Random Forest
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9937626144318499,YOLO26 angles,Random Forest
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.992770488447598,YOLO26 angles,Random Forest
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.992770488447598,YOLO26 angles,Random Forest
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.8945416106043431,YOLO26 angles,Random Forest
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.8985696807797816,YOLO26 angles,Random Forest
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.992770488447598,YOLO26 angles,Random Forest
+PB_S04_R01.mp4,S04,Rounded Back,Rounded Back,0.8850979836757886,YOLO26 angles,Random Forest
+PB_S04_R02.mp4,S04,Rounded Back,Rounded Back,0.811889085619091,YOLO26 angles,Random Forest
+PB_S04_R03.mp4,S04,Rounded Back,Rounded Back,0.9911601270395736,YOLO26 angles,Random Forest
+PB_S04_R04.mp4,S04,Rounded Back,Rounded Back,0.6382535527727161,YOLO26 angles,Random Forest
+PB_S04_R05.mp4,S04,Rounded Back,Rounded Back,0.9854059456425376,YOLO26 angles,Random Forest
+PB_S04_R06.mp4,S04,Rounded Back,Rounded Back,0.8801297949485897,YOLO26 angles,Random Forest
+PB_S04_R07.mp4,S04,Rounded Back,Rounded Back,0.9891741253862256,YOLO26 angles,Random Forest
+PB_S04_R08.mp4,S04,Rounded Back,Rounded Back,0.8778082249099254,YOLO26 angles,Random Forest
+PB_S04_R09.mp4,S04,Rounded Back,Rounded Back,0.8777798174771886,YOLO26 angles,Random Forest
+PB_S04_R10.mp4,S04,Rounded Back,Rounded Back,0.9285238017486336,YOLO26 angles,Random Forest
+PB_S07_R11.mp4,S07,Rounded Back,Rounded Back,0.9634864558411513,YOLO26 angles,Random Forest
+PB_S07_R12.mp4,S07,Rounded Back,Rounded Back,0.9893637674918054,YOLO26 angles,Random Forest
+PB_S07_R13.mp4,S07,Rounded Back,Rounded Back,0.9903716415075535,YOLO26 angles,Random Forest
+PB_S07_R14.mp4,S07,Rounded Back,Rounded Back,0.9502915607198589,YOLO26 angles,Random Forest
+PB_S07_R15.mp4,S07,Rounded Back,Rounded Back,0.9851017133515494,YOLO26 angles,Random Forest
+PB_S07_R16.mp4,S07,Rounded Back,Rounded Back,0.9778378514358429,YOLO26 angles,Random Forest
+PB_S07_R17.mp4,S07,Rounded Back,Rounded Back,0.9923873895390496,YOLO26 angles,Random Forest
+PB_S07_R18.mp4,S07,Rounded Back,Rounded Back,0.9730596116416826,YOLO26 angles,Random Forest
+PB_S07_R19.mp4,S07,Rounded Back,Rounded Back,0.9910400211179969,YOLO26 angles,Random Forest
+PB_S07_R20.mp4,S07,Rounded Back,Rounded Back,0.9794327881447036,YOLO26 angles,Random Forest
+GB_S04_R01.mp4,S04,Correct Technique,Correct Technique,0.7268961560813593,Supplied full baseline (131 clips),Random Forest
+GB_S04_R02.mp4,S04,Correct Technique,Correct Technique,0.7024295096445069,Supplied full baseline (131 clips),Random Forest
+GB_S04_R03.mp4,S04,Correct Technique,Correct Technique,0.7807757844443446,Supplied full baseline (131 clips),Random Forest
+GB_S04_R04.mp4,S04,Correct Technique,Correct Technique,0.9803026616098949,Supplied full baseline (131 clips),Random Forest
+GB_S04_R05.mp4,S04,Correct Technique,Correct Technique,0.8249313858494561,Supplied full baseline (131 clips),Random Forest
+GB_S04_R06.mp4,S04,Correct Technique,Correct Technique,0.7465714420343205,Supplied full baseline (131 clips),Random Forest
+GB_S04_R07.mp4,S04,Correct Technique,Correct Technique,0.9428143899658742,Supplied full baseline (131 clips),Random Forest
+GB_S04_R08.mp4,S04,Correct Technique,Correct Technique,0.7039137194047376,Supplied full baseline (131 clips),Random Forest
+GB_S04_R09.mp4,S04,Correct Technique,Correct Technique,0.551382880179993,Supplied full baseline (131 clips),Random Forest
+GB_S04_R10.mp4,S04,Correct Technique,Correct Technique,0.7796366909010648,Supplied full baseline (131 clips),Random Forest
+GB_S07_R11.mp4,S07,Correct Technique,Knees Beyond Toes,0.8299589107837823,Supplied full baseline (131 clips),Random Forest
+GB_S07_R12.mp4,S07,Correct Technique,Knees Beyond Toes,0.8358687766693473,Supplied full baseline (131 clips),Random Forest
+GB_S07_R13.mp4,S07,Correct Technique,Knees Beyond Toes,0.9455038223415787,Supplied full baseline (131 clips),Random Forest
+GB_S07_R14.mp4,S07,Correct Technique,Knees Beyond Toes,0.8251968283178113,Supplied full baseline (131 clips),Random Forest
+GB_S07_R15.mp4,S07,Correct Technique,Knees Beyond Toes,0.6405723165799929,Supplied full baseline (131 clips),Random Forest
+GB_S07_R16.mp4,S07,Correct Technique,Knees Beyond Toes,0.8674125825621639,Supplied full baseline (131 clips),Random Forest
+GB_S07_R17.mp4,S07,Correct Technique,Knees Beyond Toes,0.784458631220377,Supplied full baseline (131 clips),Random Forest
+GB_S07_R18.mp4,S07,Correct Technique,Knees Beyond Toes,0.8247012255282425,Supplied full baseline (131 clips),Random Forest
+GB_S07_R19.mp4,S07,Correct Technique,Knees Beyond Toes,0.7972196391738101,Supplied full baseline (131 clips),Random Forest
+GB_S07_R20.mp4,S07,Correct Technique,Knees Beyond Toes,0.5575542810064791,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R01.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9453481161591089,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R02.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9510530132451817,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R03.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9590530132451817,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R04.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9445291066534917,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R05.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9527540441730167,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R06.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.8989337010004841,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R07.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9625997720705488,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R08.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9630631681755797,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R09.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.9749194396532429,Supplied full baseline (131 clips),Random Forest
+LLK_S04_R10.mp4,S04,Knees Beyond Toes,Knees Beyond Toes,0.8367970156648131,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R11.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9843267560438436,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R12.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9787326483198923,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R13.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9694521530813363,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R14.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9901100865128025,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R15.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.983001439322704,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R16.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9874896837241693,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R17.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9860876218684992,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R18.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9686418376673045,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R19.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.9672397758116343,Supplied full baseline (131 clips),Random Forest
+LLK_S07_R20.mp4,S07,Knees Beyond Toes,Knees Beyond Toes,0.988766985838445,Supplied full baseline (131 clips),Random Forest
+PB_S04_R01.mp4,S04,Rounded Back,Rounded Back,0.8337236822394188,Supplied full baseline (131 clips),Random Forest
+PB_S04_R02.mp4,S04,Rounded Back,Rounded Back,0.8659460828171384,Supplied full baseline (131 clips),Random Forest
+PB_S04_R03.mp4,S04,Rounded Back,Rounded Back,0.7788149215627828,Supplied full baseline (131 clips),Random Forest
+PB_S04_R04.mp4,S04,Rounded Back,Rounded Back,0.5633247510453422,Supplied full baseline (131 clips),Random Forest
+PB_S04_R05.mp4,S04,Rounded Back,Rounded Back,0.9661082729420363,Supplied full baseline (131 clips),Random Forest
+PB_S04_R06.mp4,S04,Rounded Back,Rounded Back,0.7537656741257097,Supplied full baseline (131 clips),Random Forest
+PB_S04_R07.mp4,S04,Rounded Back,Rounded Back,0.9297035604372801,Supplied full baseline (131 clips),Random Forest
+PB_S04_R08.mp4,S04,Rounded Back,Rounded Back,0.8630444121837292,Supplied full baseline (131 clips),Random Forest
+PB_S04_R09.mp4,S04,Rounded Back,Rounded Back,0.8363489884315451,Supplied full baseline (131 clips),Random Forest
+PB_S04_R10.mp4,S04,Rounded Back,Rounded Back,0.7546018625852058,Supplied full baseline (131 clips),Random Forest
+PB_S07_R11.mp4,S07,Rounded Back,Rounded Back,0.9846246030388327,Supplied full baseline (131 clips),Random Forest
+PB_S07_R12.mp4,S07,Rounded Back,Rounded Back,0.9636193308286364,Supplied full baseline (131 clips),Random Forest
+PB_S07_R13.mp4,S07,Rounded Back,Rounded Back,0.8849651765934973,Supplied full baseline (131 clips),Random Forest
+PB_S07_R14.mp4,S07,Rounded Back,Rounded Back,0.9497766120250759,Supplied full baseline (131 clips),Random Forest
+PB_S07_R15.mp4,S07,Rounded Back,Rounded Back,0.9062295763524317,Supplied full baseline (131 clips),Random Forest
+PB_S07_R16.mp4,S07,Rounded Back,Rounded Back,0.9718387325312391,Supplied full baseline (131 clips),Random Forest
+PB_S07_R17.mp4,S07,Rounded Back,Rounded Back,0.9791251443329038,Supplied full baseline (131 clips),Random Forest
+PB_S07_R18.mp4,S07,Rounded Back,Rounded Back,0.9615940732755341,Supplied full baseline (131 clips),Random Forest
+PB_S07_R19.mp4,S07,Rounded Back,Rounded Back,0.9725745818297737,Supplied full baseline (131 clips),Random Forest
+PB_S07_R20.mp4,S07,Rounded Back,Rounded Back,0.96349614808492,Supplied full baseline (131 clips),Random Forest

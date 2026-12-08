@@ -1,0 +1,13 @@
+{
+  "weights": "yolo26n-pose.pt",
+  "ultralytics": "8.4.227",
+  "imgsz": 640,
+  "keypoint_min": 0.35,
+  "detection_conf": 0.25,
+  "geometry_version": "v1",
+  "precision": "fp32",
+  "cache_id": "683c710f855b",
+  "torch": "2.14.1+cpu",
+  "opencv": "5.1.0",
+  "device": "cpu"
+}

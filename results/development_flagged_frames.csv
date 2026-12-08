@@ -1,0 +1,264 @@
+split,label,video,frame,knee_angle,hip_angle,trunk_angle,class_code,participant,repetition,original_label,range_anomaly,jump_anomaly,flagged
+training,Correct Technique,GB_S01_R04.mp4,104,102.74,110.65,6.23,GB,S01,R04,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R05.mp4,5,94.33,164.37,54.46,GB,S01,R05,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R05.mp4,6,169.11,140.96,42.71,GB,S01,R05,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R15.mp4,24,101.73,121.65,40.08,GB,S01,R15,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R16.mp4,13,138.95,79.02,66.7,GB,S01,R16,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R16.mp4,15,93.72,82.63,65.37,GB,S01,R16,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R17.mp4,11,115.84,68.25,64.93,GB,S01,R17,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R17.mp4,19,123.92,104.9,50.72,GB,S01,R17,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R17.mp4,29,169.0,142.64,23.85,GB,S01,R17,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R18.mp4,21,82.73,115.01,35.73,GB,S01,R18,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R18.mp4,22,116.91,116.74,32.82,GB,S01,R18,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R18.mp4,109,93.27,112.31,47.62,GB,S01,R18,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R18.mp4,119,104.94,85.4,55.69,GB,S01,R18,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R19.mp4,23,145.52,118.46,43.66,GB,S01,R19,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R19.mp4,132,86.96,108.76,46.86,GB,S01,R19,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R19.mp4,135,118.18,107.29,49.22,GB,S01,R19,gerakan_benar,False,True,True
+training,Correct Technique,GB_S01_R20.mp4,2,162.37,32.49,125.24,GB,S01,R20,gerakan_benar,True,True,True
+training,Correct Technique,GB_S01_R20.mp4,4,97.36,38.11,79.12,GB,S01,R20,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R27.mp4,2,167.18,147.72,83.69,GB,S02,R27,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R27.mp4,4,153.17,57.68,131.14,GB,S02,R27,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R27.mp4,5,155.07,51.21,136.38,GB,S02,R27,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R27.mp4,6,104.39,69.55,144.83,GB,S02,R27,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R27.mp4,8,113.08,62.5,70.41,GB,S02,R27,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R29.mp4,8,168.26,71.48,105.49,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,9,169.36,73.43,106.71,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,10,170.04,73.42,108.94,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,11,178.81,65.41,111.45,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,12,172.97,61.92,108.65,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,13,173.86,57.6,112.63,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,14,159.89,47.17,116.5,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,15,163.27,43.67,123.38,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,16,164.04,43.58,123.21,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,17,170.74,41.44,128.45,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,18,177.85,40.45,135.55,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,19,171.37,43.22,138.42,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,20,175.77,51.83,131.79,GB,S02,R29,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R29.mp4,22,179.63,159.83,18.27,GB,S02,R29,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R31.mp4,22,158.11,158.59,9.14,GB,S02,R31,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R31.mp4,66,107.48,82.03,57.99,GB,S02,R31,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R33.mp4,73,84.06,81.01,59.22,GB,S02,R33,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R34.mp4,5,170.36,64.98,100.43,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,8,171.09,69.57,101.36,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,9,167.37,66.92,102.18,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,10,153.69,62.1,104.05,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,11,162.51,64.88,103.08,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,12,153.21,55.48,108.54,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,13,149.06,55.93,109.04,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,14,156.64,63.89,105.02,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,15,177.57,72.52,102.83,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,16,179.17,53.45,122.7,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,17,141.83,27.59,148.46,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,18,154.78,34.33,152.0,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,19,166.41,27.29,174.22,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,20,124.85,36.79,176.9,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,21,48.51,4.58,166.57,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,22,58.24,113.83,122.59,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,23,48.64,166.71,140.81,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,24,7.41,176.24,87.86,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,25,88.96,153.59,125.52,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,26,82.25,171.58,148.9,GB,S02,R34,gerakan_benar,True,False,True
+training,Correct Technique,GB_S02_R34.mp4,27,118.89,137.4,72.54,GB,S02,R34,gerakan_benar,False,True,True
+training,Correct Technique,GB_S02_R34.mp4,28,17.29,173.64,112.43,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,29,155.91,28.08,163.6,GB,S02,R34,gerakan_benar,True,True,True
+training,Correct Technique,GB_S02_R34.mp4,31,176.35,172.05,8.78,GB,S02,R34,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R37.mp4,58,156.02,165.23,1.86,GB,S03,R37,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R38.mp4,28,42.2,44.01,67.95,GB,S03,R38,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R39.mp4,2,75.2,67.27,82.7,GB,S03,R39,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R39.mp4,3,127.49,128.73,91.71,GB,S03,R39,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R39.mp4,5,43.18,55.03,62.01,GB,S03,R39,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R39.mp4,10,90.07,72.39,57.6,GB,S03,R39,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R39.mp4,15,123.16,94.27,38.0,GB,S03,R39,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R39.mp4,28,118.2,117.09,8.3,GB,S03,R39,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R40.mp4,46,159.39,157.54,2.5,GB,S03,R40,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R41.mp4,31,17.41,55.24,60.05,GB,S03,R41,gerakan_benar,True,False,True
+training,Correct Technique,GB_S03_R41.mp4,45,156.05,135.81,19.05,GB,S03,R41,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R42.mp4,16,129.06,98.19,43.08,GB,S03,R42,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R42.mp4,34,77.56,92.44,4.74,GB,S03,R42,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R42.mp4,51,84.02,89.07,32.03,GB,S03,R42,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R43.mp4,33,137.6,142.82,2.93,GB,S03,R43,gerakan_benar,False,True,True
+training,Correct Technique,GB_S03_R43.mp4,41,138.0,152.86,6.85,GB,S03,R43,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R44.mp4,3,176.38,130.07,58.58,GB,S05,R44,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R49.mp4,66,129.81,92.18,53.44,GB,S05,R49,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,2,160.89,147.37,25.33,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,3,154.06,109.94,57.85,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,14,116.37,117.41,24.15,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,16,121.27,26.6,126.19,GB,S05,R51,gerakan_benar,True,True,True
+training,Correct Technique,GB_S05_R51.mp4,17,126.65,44.54,109.15,GB,S05,R51,gerakan_benar,True,False,True
+training,Correct Technique,GB_S05_R51.mp4,18,135.4,2.21,159.8,GB,S05,R51,gerakan_benar,True,True,True
+training,Correct Technique,GB_S05_R51.mp4,19,127.94,101.57,101.37,GB,S05,R51,gerakan_benar,True,True,True
+training,Correct Technique,GB_S05_R51.mp4,21,146.8,149.21,41.07,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,22,164.98,179.05,3.6,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,23,123.62,97.96,44.54,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S05_R51.mp4,25,178.65,170.22,35.04,GB,S05,R51,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R54.mp4,1,170.4,61.78,108.4,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,2,147.35,103.36,98.56,GB,S06,R54,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R54.mp4,3,145.0,8.34,154.93,GB,S06,R54,gerakan_benar,True,True,True
+training,Correct Technique,GB_S06_R54.mp4,4,177.46,31.03,140.29,GB,S06,R54,gerakan_benar,True,True,True
+training,Correct Technique,GB_S06_R54.mp4,5,173.93,20.75,141.37,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,6,162.78,1.47,156.32,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,7,176.13,7.99,179.2,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,8,162.24,24.77,147.13,GB,S06,R54,gerakan_benar,True,True,True
+training,Correct Technique,GB_S06_R54.mp4,9,169.66,35.19,141.29,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,10,171.93,31.34,141.3,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,11,164.7,28.14,143.53,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,12,168.3,64.34,111.97,GB,S06,R54,gerakan_benar,True,True,True
+training,Correct Technique,GB_S06_R54.mp4,13,165.21,40.06,140.92,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,14,160.66,22.61,150.01,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,15,141.93,5.14,156.24,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,16,160.61,17.77,158.8,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,17,170.26,17.21,165.27,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,18,154.13,26.97,145.94,GB,S06,R54,gerakan_benar,True,False,True
+training,Correct Technique,GB_S06_R54.mp4,19,155.22,52.44,114.82,GB,S06,R54,gerakan_benar,True,True,True
+training,Correct Technique,GB_S06_R54.mp4,21,125.77,114.81,28.21,GB,S06,R54,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R54.mp4,71,60.78,70.6,22.61,GB,S06,R54,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R54.mp4,72,107.69,87.73,25.16,GB,S06,R54,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R54.mp4,73,142.38,124.98,25.33,GB,S06,R54,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R55.mp4,78,49.95,63.42,35.27,GB,S06,R55,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R55.mp4,79,91.15,66.04,36.57,GB,S06,R55,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R55.mp4,80,125.3,91.62,38.45,GB,S06,R55,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R60.mp4,76,114.75,99.03,40.29,GB,S06,R60,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R61.mp4,17,91.51,71.29,41.08,GB,S06,R61,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R63.mp4,2,178.87,152.92,25.62,GB,S06,R63,gerakan_benar,False,True,True
+training,Correct Technique,GB_S06_R63.mp4,4,71.16,46.81,51.9,GB,S06,R63,gerakan_benar,False,True,True
+training,Knees Beyond Toes,LLK_S01_R07.mp4,35,130.9,94.52,49.09,LLK,S01,R07,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S01_R10.mp4,34,126.18,99.83,50.7,LLK,S01,R10,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S03_R12.mp4,14,94.4,67.85,56.3,LLK,S03,R12,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S03_R14.mp4,15,88.15,64.23,48.32,LLK,S03,R14,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S03_R14.mp4,25,143.07,126.86,19.65,LLK,S03,R14,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S03_R14.mp4,51,123.67,121.4,4.76,LLK,S03,R14,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S03_R14.mp4,64,54.45,70.94,40.3,LLK,S03,R14,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S05_R15.mp4,2,74.94,30.39,66.13,LLK,S05,R15,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R25.mp4,2,4.23,3.15,55.64,LLK,S06,R25,lutut_lebih_jari_kaki,True,True,True
+training,Knees Beyond Toes,LLK_S06_R25.mp4,3,44.1,40.19,56.08,LLK,S06,R25,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R25.mp4,4,1.49,13.99,55.56,LLK,S06,R25,lutut_lebih_jari_kaki,True,True,True
+training,Knees Beyond Toes,LLK_S06_R25.mp4,5,64.85,47.6,57.38,LLK,S06,R25,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R26.mp4,85,62.64,69.13,21.79,LLK,S06,R26,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R26.mp4,86,23.66,40.15,26.78,LLK,S06,R26,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R26.mp4,87,55.6,53.41,32.2,LLK,S06,R26,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R27.mp4,79,69.34,65.44,43.67,LLK,S06,R27,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R27.mp4,80,37.94,40.66,43.53,LLK,S06,R27,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R29.mp4,86,37.19,48.21,36.87,LLK,S06,R29,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R29.mp4,87,8.76,26.35,36.93,LLK,S06,R29,lutut_lebih_jari_kaki,True,False,True
+training,Knees Beyond Toes,LLK_S06_R29.mp4,89,64.85,52.67,41.09,LLK,S06,R29,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R30.mp4,80,35.15,24.09,38.06,LLK,S06,R30,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R30.mp4,86,64.53,49.41,42.32,LLK,S06,R30,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R31.mp4,85,34.11,44.29,38.51,LLK,S06,R31,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R32.mp4,3,93.79,48.74,65.27,LLK,S06,R32,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R32.mp4,7,117.78,69.54,64.52,LLK,S06,R32,lutut_lebih_jari_kaki,False,True,True
+training,Knees Beyond Toes,LLK_S06_R34.mp4,81,7.22,107.74,55.26,LLK,S06,R34,lutut_lebih_jari_kaki,True,True,True
+training,Knees Beyond Toes,LLK_S06_R34.mp4,82,10.1,71.93,56.19,LLK,S06,R34,lutut_lebih_jari_kaki,True,True,True
+training,Knees Beyond Toes,LLK_S06_R34.mp4,83,99.17,65.44,54.62,LLK,S06,R34,lutut_lebih_jari_kaki,False,True,True
+training,Rounded Back,PB_S03_R12.mp4,78,118.71,129.13,12.25,PB,S03,R12,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S03_R13.mp4,69,97.38,107.17,21.69,PB,S03,R13,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S03_R14.mp4,81,108.1,122.75,17.49,PB,S03,R14,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,16,126.67,62.55,100.75,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,17,120.72,20.33,136.34,PB,S05,R15,punggung_bungkuk,True,True,True
+training,Rounded Back,PB_S05_R15.mp4,18,132.52,36.97,118.77,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,19,129.25,37.79,113.62,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,20,126.49,41.54,111.26,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,21,120.74,67.25,77.78,PB,S05,R15,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,23,134.16,162.38,6.3,PB,S05,R15,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,24,174.92,113.96,23.46,PB,S05,R15,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,25,165.64,68.12,88.73,PB,S05,R15,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,35,123.17,137.13,24.77,PB,S05,R15,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,37,140.29,144.98,19.9,PB,S05,R15,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R15.mp4,94,171.29,63.23,100.1,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,95,171.01,61.25,102.01,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,96,171.11,62.39,101.28,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,97,170.23,60.91,102.33,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,98,171.12,60.48,102.94,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,99,170.36,59.48,103.28,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R15.mp4,100,169.52,58.57,103.5,PB,S05,R15,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,1,167.28,59.09,102.06,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,2,167.04,59.37,101.88,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,3,166.3,59.48,101.44,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,84,171.22,61.89,100.12,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,85,170.16,61.11,100.37,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,86,169.24,59.75,101.31,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,87,168.06,58.64,101.98,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R16.mp4,88,166.73,58.11,102.02,PB,S05,R16,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,1,167.12,59.22,101.37,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,2,166.87,59.42,100.98,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,3,166.7,58.75,101.54,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,4,166.12,58.44,101.5,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,5,164.84,57.6,101.7,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,6,164.19,57.79,101.19,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,7,162.74,57.4,100.86,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,8,160.73,57.04,100.11,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,29,74.67,126.63,27.29,PB,S05,R17,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R17.mp4,30,133.25,134.23,25.12,PB,S05,R17,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R17.mp4,73,139.68,88.27,56.39,PB,S05,R17,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R17.mp4,92,167.26,58.43,100.38,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,93,167.14,58.0,100.52,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,94,167.65,58.36,100.75,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,95,167.28,57.99,101.1,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R17.mp4,96,167.47,57.89,101.2,PB,S05,R17,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R18.mp4,1,166.36,58.65,100.18,PB,S05,R18,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R19.mp4,24,106.15,127.87,22.87,PB,S05,R19,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R20.mp4,8,174.62,64.17,100.99,PB,S05,R20,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R20.mp4,9,174.13,63.72,101.26,PB,S05,R20,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R20.mp4,10,172.62,64.66,100.4,PB,S05,R20,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R20.mp4,19,173.86,17.32,83.93,PB,S05,R20,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R20.mp4,20,139.75,38.07,79.78,PB,S05,R20,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R20.mp4,21,166.85,89.4,74.34,PB,S05,R20,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R21.mp4,62,126.74,89.85,45.53,PB,S05,R21,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R22.mp4,90,174.46,62.53,100.23,PB,S05,R22,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R22.mp4,92,173.89,63.14,101.09,PB,S05,R22,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R23.mp4,1,173.58,62.61,101.4,PB,S05,R23,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R23.mp4,2,172.93,62.13,101.66,PB,S05,R23,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R23.mp4,3,172.75,61.71,101.93,PB,S05,R23,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R23.mp4,4,172.23,61.41,101.62,PB,S05,R23,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R24.mp4,84,176.14,71.95,85.08,PB,S05,R24,punggung_bungkuk,False,True,True
+training,Rounded Back,PB_S05_R24.mp4,92,179.96,68.37,100.38,PB,S05,R24,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R24.mp4,93,179.75,68.21,100.45,PB,S05,R24,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S05_R24.mp4,94,179.63,68.06,100.67,PB,S05,R24,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R28.mp4,5,151.97,48.29,100.29,PB,S06,R28,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R28.mp4,6,151.86,48.05,100.53,PB,S06,R28,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R28.mp4,7,152.41,48.33,100.53,PB,S06,R28,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R28.mp4,8,152.29,48.42,100.42,PB,S06,R28,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,3,150.29,47.29,101.12,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,4,150.72,46.63,101.87,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,5,150.44,46.12,101.99,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,6,150.44,46.7,101.4,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,7,149.89,46.93,100.75,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,8,150.06,47.61,100.24,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R29.mp4,9,150.22,47.81,100.41,PB,S06,R29,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R31.mp4,106,153.27,49.21,100.91,PB,S06,R31,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R31.mp4,107,153.75,49.36,101.56,PB,S06,R31,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R31.mp4,108,153.75,48.88,102.1,PB,S06,R31,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,1,148.79,48.44,100.81,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,111,153.75,49.61,100.91,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,112,153.8,49.81,100.92,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,113,153.94,49.5,101.45,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,114,153.9,48.43,102.47,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,115,154.71,47.78,103.57,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,116,155.29,47.49,104.37,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R32.mp4,117,155.56,47.29,104.84,PB,S06,R32,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,1,154.15,45.96,104.98,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,2,153.57,45.14,105.49,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,3,152.71,44.61,105.82,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,4,151.92,44.71,105.68,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,5,152.08,45.25,105.33,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,6,152.66,45.82,105.21,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,7,153.72,48.83,102.6,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,8,154.16,51.75,100.05,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,115,150.86,48.85,100.19,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,116,151.04,48.64,100.38,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,117,150.87,47.73,101.08,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,118,150.25,46.13,102.44,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R33.mp4,119,149.74,45.56,102.9,PB,S06,R33,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,1,150.14,46.92,101.91,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,2,150.59,47.61,101.45,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,3,150.36,47.78,101.19,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,4,150.16,47.45,101.38,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,5,150.2,46.71,101.99,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,6,150.14,46.2,102.5,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,7,149.86,45.98,102.45,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,8,148.58,45.11,102.3,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,9,147.87,44.78,102.22,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,10,147.37,44.76,102.05,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,11,147.01,44.9,101.93,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,12,146.88,45.29,101.77,PB,S06,R34,punggung_bungkuk,True,False,True
+training,Rounded Back,PB_S06_R34.mp4,13,147.07,46.34,101.03,PB,S06,R34,punggung_bungkuk,True,False,True

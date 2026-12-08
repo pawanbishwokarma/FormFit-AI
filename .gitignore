@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.venv/
+videos/
+cache/
+*.pt
+*.part

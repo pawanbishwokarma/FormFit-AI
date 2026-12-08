@@ -1,0 +1,192 @@
+video,split,participant,label,frame_count,first_frame,last_frame,duration_s
+GB_S01_R01.mp4,training,S01,Correct Technique,120,1,120,4.0
+GB_S01_R02.mp4,training,S01,Correct Technique,132,1,132,4.4
+GB_S01_R03.mp4,training,S01,Correct Technique,128,1,128,4.266666666666667
+GB_S01_R04.mp4,training,S01,Correct Technique,128,1,128,4.266666666666667
+GB_S01_R05.mp4,training,S01,Correct Technique,130,1,130,4.333333333333333
+GB_S01_R06.mp4,training,S01,Correct Technique,128,1,128,4.266666666666667
+GB_S01_R07.mp4,training,S01,Correct Technique,142,1,142,4.733333333333333
+GB_S01_R08.mp4,training,S01,Correct Technique,163,1,163,5.433333333333334
+GB_S01_R09.mp4,training,S01,Correct Technique,157,2,158,5.233333333333333
+GB_S01_R10.mp4,training,S01,Correct Technique,134,1,134,4.466666666666667
+GB_S01_R11.mp4,training,S01,Correct Technique,136,1,136,4.533333333333333
+GB_S01_R12.mp4,training,S01,Correct Technique,133,1,133,4.433333333333334
+GB_S01_R13.mp4,training,S01,Correct Technique,124,1,124,4.133333333333334
+GB_S01_R14.mp4,training,S01,Correct Technique,136,1,136,4.533333333333333
+GB_S01_R15.mp4,training,S01,Correct Technique,138,1,138,4.6
+GB_S01_R16.mp4,training,S01,Correct Technique,151,1,151,5.033333333333333
+GB_S01_R17.mp4,training,S01,Correct Technique,141,1,141,4.7
+GB_S01_R18.mp4,training,S01,Correct Technique,135,1,135,4.5
+GB_S01_R19.mp4,training,S01,Correct Technique,162,1,162,5.4
+GB_S01_R20.mp4,training,S01,Correct Technique,134,1,135,4.5
+GB_S01_R21.mp4,training,S01,Correct Technique,151,1,151,5.033333333333333
+GB_S01_R22.mp4,training,S01,Correct Technique,137,1,137,4.566666666666666
+GB_S01_R23.mp4,training,S01,Correct Technique,132,1,132,4.4
+GB_S01_R24.mp4,training,S01,Correct Technique,151,1,151,5.033333333333333
+GB_S02_R25.mp4,training,S02,Correct Technique,80,1,80,2.6666666666666665
+GB_S02_R26.mp4,training,S02,Correct Technique,79,1,79,2.6333333333333333
+GB_S02_R27.mp4,training,S02,Correct Technique,81,1,84,2.8
+GB_S02_R28.mp4,training,S02,Correct Technique,84,1,84,2.8
+GB_S02_R29.mp4,training,S02,Correct Technique,88,1,89,2.966666666666667
+GB_S02_R30.mp4,training,S02,Correct Technique,87,1,87,2.9
+GB_S02_R31.mp4,training,S02,Correct Technique,79,1,80,2.6666666666666665
+GB_S02_R32.mp4,training,S02,Correct Technique,72,1,72,2.4
+GB_S02_R33.mp4,training,S02,Correct Technique,82,1,83,2.7666666666666666
+GB_S02_R34.mp4,training,S02,Correct Technique,85,1,86,2.8666666666666667
+GB_S02_R35.mp4,training,S02,Correct Technique,94,2,95,3.1333333333333333
+GB_S03_R36.mp4,training,S03,Correct Technique,85,2,89,2.933333333333333
+GB_S03_R37.mp4,training,S03,Correct Technique,96,1,96,3.2
+GB_S03_R38.mp4,training,S03,Correct Technique,94,1,94,3.1333333333333333
+GB_S03_R39.mp4,training,S03,Correct Technique,63,1,64,2.1333333333333333
+GB_S03_R40.mp4,training,S03,Correct Technique,85,1,85,2.8333333333333335
+GB_S03_R41.mp4,training,S03,Correct Technique,90,1,90,3.0
+GB_S03_R42.mp4,training,S03,Correct Technique,64,1,64,2.1333333333333333
+GB_S03_R43.mp4,training,S03,Correct Technique,63,1,63,2.1
+GB_S04_R01.mp4,testing,S04,Correct Technique,87,1,87,2.9
+GB_S04_R02.mp4,testing,S04,Correct Technique,90,1,90,3.0
+GB_S04_R03.mp4,testing,S04,Correct Technique,88,1,88,2.933333333333333
+GB_S04_R04.mp4,testing,S04,Correct Technique,95,1,95,3.1666666666666665
+GB_S04_R05.mp4,testing,S04,Correct Technique,90,1,90,3.0
+GB_S04_R06.mp4,testing,S04,Correct Technique,98,1,98,3.2666666666666666
+GB_S04_R07.mp4,testing,S04,Correct Technique,90,1,90,3.0
+GB_S04_R08.mp4,testing,S04,Correct Technique,101,1,101,3.3666666666666667
+GB_S04_R09.mp4,testing,S04,Correct Technique,92,1,92,3.066666666666667
+GB_S04_R10.mp4,testing,S04,Correct Technique,93,1,93,3.1
+GB_S05_R44.mp4,training,S05,Correct Technique,84,1,85,2.8333333333333335
+GB_S05_R45.mp4,training,S05,Correct Technique,82,1,82,2.7333333333333334
+GB_S05_R46.mp4,training,S05,Correct Technique,91,1,91,3.033333333333333
+GB_S05_R47.mp4,training,S05,Correct Technique,81,1,81,2.7
+GB_S05_R48.mp4,training,S05,Correct Technique,87,1,87,2.9
+GB_S05_R49.mp4,training,S05,Correct Technique,78,1,78,2.6
+GB_S05_R50.mp4,training,S05,Correct Technique,71,1,71,2.3666666666666667
+GB_S05_R51.mp4,training,S05,Correct Technique,88,1,88,2.933333333333333
+GB_S05_R52.mp4,training,S05,Correct Technique,86,1,86,2.8666666666666667
+GB_S05_R53.mp4,training,S05,Correct Technique,87,1,87,2.9
+GB_S06_R54.mp4,training,S06,Correct Technique,95,1,96,3.2
+GB_S06_R55.mp4,training,S06,Correct Technique,94,1,94,3.1333333333333333
+GB_S06_R56.mp4,training,S06,Correct Technique,91,1,91,3.033333333333333
+GB_S06_R57.mp4,training,S06,Correct Technique,101,1,101,3.3666666666666667
+GB_S06_R58.mp4,training,S06,Correct Technique,91,1,91,3.033333333333333
+GB_S06_R59.mp4,training,S06,Correct Technique,94,1,94,3.1333333333333333
+GB_S06_R60.mp4,training,S06,Correct Technique,100,1,100,3.3333333333333335
+GB_S06_R61.mp4,training,S06,Correct Technique,92,1,92,3.066666666666667
+GB_S06_R62.mp4,training,S06,Correct Technique,82,1,82,2.7333333333333334
+GB_S06_R63.mp4,training,S06,Correct Technique,96,1,97,3.2333333333333334
+GB_S07_R11.mp4,testing,S07,Correct Technique,142,1,142,4.733333333333333
+GB_S07_R12.mp4,testing,S07,Correct Technique,146,1,146,4.866666666666666
+GB_S07_R13.mp4,testing,S07,Correct Technique,147,1,147,4.9
+GB_S07_R14.mp4,testing,S07,Correct Technique,151,1,151,5.033333333333333
+GB_S07_R15.mp4,testing,S07,Correct Technique,134,1,134,4.466666666666667
+GB_S07_R16.mp4,testing,S07,Correct Technique,146,1,146,4.866666666666666
+GB_S07_R17.mp4,testing,S07,Correct Technique,144,1,144,4.8
+GB_S07_R18.mp4,testing,S07,Correct Technique,146,1,146,4.866666666666666
+GB_S07_R19.mp4,testing,S07,Correct Technique,142,1,142,4.733333333333333
+GB_S07_R20.mp4,testing,S07,Correct Technique,140,1,140,4.666666666666667
+LLK_S01_R01.mp4,training,S01,Knees Beyond Toes,130,1,130,4.333333333333333
+LLK_S01_R02.mp4,training,S01,Knees Beyond Toes,130,1,130,4.333333333333333
+LLK_S01_R03.mp4,training,S01,Knees Beyond Toes,148,1,148,4.933333333333334
+LLK_S01_R04.mp4,training,S01,Knees Beyond Toes,137,1,137,4.566666666666666
+LLK_S01_R05.mp4,training,S01,Knees Beyond Toes,155,1,155,5.166666666666667
+LLK_S01_R06.mp4,training,S01,Knees Beyond Toes,131,2,132,4.366666666666666
+LLK_S01_R07.mp4,training,S01,Knees Beyond Toes,181,1,181,6.033333333333333
+LLK_S01_R08.mp4,training,S01,Knees Beyond Toes,134,1,134,4.466666666666667
+LLK_S01_R09.mp4,training,S01,Knees Beyond Toes,119,1,119,3.966666666666667
+LLK_S01_R10.mp4,training,S01,Knees Beyond Toes,137,1,137,4.566666666666666
+LLK_S03_R11.mp4,training,S03,Knees Beyond Toes,117,1,117,3.9
+LLK_S03_R12.mp4,training,S03,Knees Beyond Toes,68,2,69,2.2666666666666666
+LLK_S03_R13.mp4,training,S03,Knees Beyond Toes,116,1,116,3.8666666666666667
+LLK_S03_R14.mp4,training,S03,Knees Beyond Toes,68,2,69,2.2666666666666666
+LLK_S04_R01.mp4,testing,S04,Knees Beyond Toes,109,1,109,3.6333333333333333
+LLK_S04_R02.mp4,testing,S04,Knees Beyond Toes,112,1,112,3.7333333333333334
+LLK_S04_R03.mp4,testing,S04,Knees Beyond Toes,104,1,104,3.466666666666667
+LLK_S04_R04.mp4,testing,S04,Knees Beyond Toes,113,1,113,3.7666666666666666
+LLK_S04_R05.mp4,testing,S04,Knees Beyond Toes,99,1,99,3.3
+LLK_S04_R06.mp4,testing,S04,Knees Beyond Toes,113,1,113,3.7666666666666666
+LLK_S04_R07.mp4,testing,S04,Knees Beyond Toes,91,1,91,3.033333333333333
+LLK_S04_R08.mp4,testing,S04,Knees Beyond Toes,103,1,103,3.433333333333333
+LLK_S04_R09.mp4,testing,S04,Knees Beyond Toes,94,1,94,3.1333333333333333
+LLK_S04_R10.mp4,testing,S04,Knees Beyond Toes,91,1,91,3.033333333333333
+LLK_S05_R15.mp4,training,S05,Knees Beyond Toes,90,1,90,3.0
+LLK_S05_R16.mp4,training,S05,Knees Beyond Toes,89,1,89,2.966666666666667
+LLK_S05_R17.mp4,training,S05,Knees Beyond Toes,80,1,80,2.6666666666666665
+LLK_S05_R18.mp4,training,S05,Knees Beyond Toes,80,1,80,2.6666666666666665
+LLK_S05_R19.mp4,training,S05,Knees Beyond Toes,87,1,87,2.9
+LLK_S05_R20.mp4,training,S05,Knees Beyond Toes,95,1,95,3.1666666666666665
+LLK_S05_R21.mp4,training,S05,Knees Beyond Toes,79,1,79,2.6333333333333333
+LLK_S05_R22.mp4,training,S05,Knees Beyond Toes,76,1,76,2.533333333333333
+LLK_S05_R23.mp4,training,S05,Knees Beyond Toes,84,1,84,2.8
+LLK_S05_R24.mp4,training,S05,Knees Beyond Toes,84,1,84,2.8
+LLK_S06_R25.mp4,training,S06,Knees Beyond Toes,109,1,109,3.6333333333333333
+LLK_S06_R26.mp4,training,S06,Knees Beyond Toes,105,1,105,3.5
+LLK_S06_R27.mp4,training,S06,Knees Beyond Toes,102,1,102,3.4
+LLK_S06_R28.mp4,training,S06,Knees Beyond Toes,104,1,104,3.466666666666667
+LLK_S06_R29.mp4,training,S06,Knees Beyond Toes,110,1,110,3.6666666666666665
+LLK_S06_R30.mp4,training,S06,Knees Beyond Toes,106,1,106,3.533333333333333
+LLK_S06_R31.mp4,training,S06,Knees Beyond Toes,103,1,103,3.433333333333333
+LLK_S06_R32.mp4,training,S06,Knees Beyond Toes,104,1,105,3.5
+LLK_S06_R33.mp4,training,S06,Knees Beyond Toes,107,1,107,3.566666666666667
+LLK_S06_R34.mp4,training,S06,Knees Beyond Toes,102,1,102,3.4
+LLK_S07_R11.mp4,testing,S07,Knees Beyond Toes,166,1,166,5.533333333333333
+LLK_S07_R12.mp4,testing,S07,Knees Beyond Toes,140,1,140,4.666666666666667
+LLK_S07_R13.mp4,testing,S07,Knees Beyond Toes,164,1,164,5.466666666666667
+LLK_S07_R14.mp4,testing,S07,Knees Beyond Toes,184,1,184,6.133333333333334
+LLK_S07_R15.mp4,testing,S07,Knees Beyond Toes,157,1,157,5.233333333333333
+LLK_S07_R16.mp4,testing,S07,Knees Beyond Toes,167,1,167,5.566666666666666
+LLK_S07_R17.mp4,testing,S07,Knees Beyond Toes,178,1,178,5.933333333333334
+LLK_S07_R18.mp4,testing,S07,Knees Beyond Toes,162,1,162,5.4
+LLK_S07_R19.mp4,testing,S07,Knees Beyond Toes,160,1,160,5.333333333333333
+LLK_S07_R20.mp4,testing,S07,Knees Beyond Toes,168,1,168,5.6
+PB_S01_R01.mp4,training,S01,Rounded Back,127,1,127,4.233333333333333
+PB_S01_R02.mp4,training,S01,Rounded Back,114,1,114,3.8
+PB_S01_R03.mp4,training,S01,Rounded Back,150,1,150,5.0
+PB_S01_R04.mp4,training,S01,Rounded Back,162,1,162,5.4
+PB_S01_R05.mp4,training,S01,Rounded Back,158,1,158,5.266666666666667
+PB_S01_R06.mp4,training,S01,Rounded Back,163,1,163,5.433333333333334
+PB_S01_R07.mp4,training,S01,Rounded Back,125,1,125,4.166666666666667
+PB_S01_R08.mp4,training,S01,Rounded Back,105,1,105,3.5
+PB_S01_R09.mp4,training,S01,Rounded Back,117,1,117,3.9
+PB_S01_R10.mp4,training,S01,Rounded Back,157,1,157,5.233333333333333
+PB_S03_R11.mp4,training,S03,Rounded Back,81,2,82,2.7
+PB_S03_R12.mp4,training,S03,Rounded Back,104,1,104,3.466666666666667
+PB_S03_R13.mp4,training,S03,Rounded Back,85,2,86,2.8333333333333335
+PB_S03_R14.mp4,training,S03,Rounded Back,102,1,102,3.4
+PB_S04_R01.mp4,testing,S04,Rounded Back,156,1,156,5.2
+PB_S04_R02.mp4,testing,S04,Rounded Back,132,1,132,4.4
+PB_S04_R03.mp4,testing,S04,Rounded Back,141,1,141,4.7
+PB_S04_R04.mp4,testing,S04,Rounded Back,98,1,98,3.2666666666666666
+PB_S04_R05.mp4,testing,S04,Rounded Back,121,1,121,4.033333333333333
+PB_S04_R06.mp4,testing,S04,Rounded Back,121,1,121,4.033333333333333
+PB_S04_R07.mp4,testing,S04,Rounded Back,134,1,134,4.466666666666667
+PB_S04_R08.mp4,testing,S04,Rounded Back,134,1,134,4.466666666666667
+PB_S04_R09.mp4,testing,S04,Rounded Back,138,1,138,4.6
+PB_S04_R10.mp4,testing,S04,Rounded Back,143,1,143,4.766666666666667
+PB_S05_R15.mp4,training,S05,Rounded Back,99,1,100,3.3333333333333335
+PB_S05_R16.mp4,training,S05,Rounded Back,88,1,88,2.933333333333333
+PB_S05_R17.mp4,training,S05,Rounded Back,96,1,96,3.2
+PB_S05_R18.mp4,training,S05,Rounded Back,89,1,89,2.966666666666667
+PB_S05_R19.mp4,training,S05,Rounded Back,81,1,81,2.7
+PB_S05_R20.mp4,training,S05,Rounded Back,99,1,99,3.3
+PB_S05_R21.mp4,training,S05,Rounded Back,83,1,83,2.7666666666666666
+PB_S05_R22.mp4,training,S05,Rounded Back,92,1,92,3.066666666666667
+PB_S05_R23.mp4,training,S05,Rounded Back,88,1,88,2.933333333333333
+PB_S05_R24.mp4,training,S05,Rounded Back,94,1,94,3.1333333333333333
+PB_S06_R25.mp4,training,S06,Rounded Back,112,1,112,3.7333333333333334
+PB_S06_R26.mp4,training,S06,Rounded Back,111,1,111,3.7
+PB_S06_R27.mp4,training,S06,Rounded Back,110,1,110,3.6666666666666665
+PB_S06_R28.mp4,training,S06,Rounded Back,117,1,117,3.9
+PB_S06_R29.mp4,training,S06,Rounded Back,114,1,114,3.8
+PB_S06_R30.mp4,training,S06,Rounded Back,112,1,112,3.7333333333333334
+PB_S06_R31.mp4,training,S06,Rounded Back,108,1,108,3.6
+PB_S06_R32.mp4,training,S06,Rounded Back,117,1,117,3.9
+PB_S06_R33.mp4,training,S06,Rounded Back,119,1,119,3.966666666666667
+PB_S06_R34.mp4,training,S06,Rounded Back,112,1,112,3.7333333333333334
+PB_S07_R11.mp4,testing,S07,Rounded Back,133,1,133,4.433333333333334
+PB_S07_R12.mp4,testing,S07,Rounded Back,135,1,135,4.5
+PB_S07_R13.mp4,testing,S07,Rounded Back,139,1,139,4.633333333333334
+PB_S07_R14.mp4,testing,S07,Rounded Back,143,1,143,4.766666666666667
+PB_S07_R15.mp4,testing,S07,Rounded Back,151,1,151,5.033333333333333
+PB_S07_R16.mp4,testing,S07,Rounded Back,131,1,131,4.366666666666666
+PB_S07_R17.mp4,testing,S07,Rounded Back,150,1,150,5.0
+PB_S07_R18.mp4,testing,S07,Rounded Back,123,1,123,4.1
+PB_S07_R19.mp4,testing,S07,Rounded Back,142,1,142,4.733333333333333
+PB_S07_R20.mp4,testing,S07,Rounded Back,108,1,108,3.6

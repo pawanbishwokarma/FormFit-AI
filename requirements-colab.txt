@@ -1,0 +1,8 @@
+-r requirements.txt
+matplotlib==3.10.0
+seaborn==0.13.2
+ultralytics==8.4.227
+gradio==6.33.0
+requests
+tqdm
+# Use the PyTorch and OpenCV builds supplied by the selected Colab runtime.

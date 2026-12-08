@@ -1,0 +1,7 @@
+{
+  "participants_disjoint": true,
+  "no_metadata_in_features": true,
+  "n_features": 27,
+  "min_test_margin": 0.552,
+  "duplicate_footage_across_splits": 0
+}

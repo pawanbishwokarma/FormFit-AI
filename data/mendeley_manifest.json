@@ -1,0 +1,4146 @@
+{
+  "id": "w5prmmxyt9",
+  "doi": {
+    "id": "10.17632/w5prmmxyt9.1",
+    "status": "allocated",
+    "prefix": "10.17632"
+  },
+  "name": "MyDeadlift Dataset: Labeled Deadlift Videos and Biomechanical Angle Data",
+  "description": "The MyDeadlift dataset contains 191 labeled videos of deadlift repetitions performed by seven male participants with different anthropometric characteristics and resistance-training experience. The recordings comprise three movement classes: Correct Movement (Gerakan Benar; GB; 83 videos), Rounded Back (Punggung Bungkuk; PB; 54 videos), and Knees Beyond Toes (Lutut Lebih Jari Kaki; LLK; 54 videos). Each video represents one complete repetition and was recorded from a fixed side-view position using the rear camera of an Apple iPhone 13 at 1920 \u00d7 1080-pixel resolution and 30 frames per second.\n\nThe dataset is divided using a subject-wise splitting protocol. The training subset contains 131 videos from five participants, while the testing subset contains 60 videos from two participants, with 20 testing videos for each movement class.\n\nThe repository also provides a processed table containing 21,813 frame-level records. Each record includes the data split, movement label, source video, frame number, knee angle, hip angle, and back-to-vertical angle. These biomechanical angles were calculated from body keypoints extracted using MediaPipe Pose. The dataset can be reused for human pose estimation, video-based exercise assessment, biomechanical movement analysis, human activity recognition, and the development or benchmarking of automated deadlift-technique classification methods.",
+  "version": 1,
+  "contributors": [
+    {
+      "institution": {
+        "id": "9f0152cc-84c2-4f0f-bf7c-81bdbf24e200",
+        "name": "Duta Wacana Christian University",
+        "ror_id": "https://ror.org/036agwg70"
+      },
+      "contribution": "Conceptualization, Data curation, Methodology, Software, Validation, Visualization, Writing - original draft",
+      "profile_id": "f2a60528-3380-4644-a0c6-ffe30f1364a8",
+      "first_name": "Ivan",
+      "last_name": "Conanta"
+    },
+    {
+      "institution": {
+        "id": "9f0152cc-84c2-4f0f-bf7c-81bdbf24e200",
+        "name": "Duta Wacana Christian University",
+        "ror_id": "https://ror.org/036agwg70"
+      },
+      "contribution": "Conceptualization, Investigation, Methodology, Validation, Writing - original draft",
+      "profile_id": "ac5428e1-1a1d-47cb-9598-6db171c70bbb",
+      "first_name": "Gloria",
+      "last_name": "Virginia",
+      "orcid_id": "0000-0002-1144-6417"
+    }
+  ],
+  "files": [
+    {
+      "filename": "Extracted_keypoints.csv",
+      "id": "ac917ab3-6840-4027-92b4-4ef1be885a43",
+      "content_details": {
+        "id": "220591d8-054c-4e69-b1a3-58a70dde4a33",
+        "sha256_hash": "1d823d39364f924c81a83f842264bd157c9eceb5c1a2fa683ee3e16a45679383",
+        "content_type": "text/csv",
+        "size": 1395496,
+        "created_date": "2026-07-19T14:18:14.485Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ac917ab3-6840-4027-92b4-4ef1be885a43/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ac917ab3-6840-4027-92b4-4ef1be885a43/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857183613Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 1395496,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R01.mp4",
+      "id": "8cd7b69a-a1cf-4299-98a6-77edb3c7d9fc",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "1ed24e7e-85b6-4d95-a785-d0c9271d79e1",
+        "sha256_hash": "00ac077b0468064837f37d627867d975c4d89923da1879a9c23d61449eb807db",
+        "content_type": "video/mp4",
+        "size": 804132,
+        "created_date": "2026-07-19T14:19:03.712Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8cd7b69a-a1cf-4299-98a6-77edb3c7d9fc/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8cd7b69a-a1cf-4299-98a6-77edb3c7d9fc/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857195243Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 804132,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R02.mp4",
+      "id": "768d6ddc-a437-468c-8caa-b72d785e71ad",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "8cad2b82-bb98-4836-a8c5-13f3e3e0a37c",
+        "sha256_hash": "bcecb6cf72e80003cb6e02f811a6ac95d382983abaec5f9849de94dd5c17a465",
+        "content_type": "video/mp4",
+        "size": 885021,
+        "created_date": "2026-07-19T14:19:04.304Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/768d6ddc-a437-468c-8caa-b72d785e71ad/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/768d6ddc-a437-468c-8caa-b72d785e71ad/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857205464Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 885021,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R03.mp4",
+      "id": "10a39a28-1eeb-45b5-8a8b-4fdc7d2b8e33",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "e6ec023a-b6c7-413d-b80a-42198cc7750f",
+        "sha256_hash": "30aee9442944f0a48290fed48e54622ac64dd6669795bd28dc8a1044748cca88",
+        "content_type": "video/mp4",
+        "size": 858443,
+        "created_date": "2026-07-19T14:19:03.771Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/10a39a28-1eeb-45b5-8a8b-4fdc7d2b8e33/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/10a39a28-1eeb-45b5-8a8b-4fdc7d2b8e33/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857215204Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 858443,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R04.mp4",
+      "id": "41b7b754-cc14-4e1e-a59a-57c2d0ffca5c",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "894aef9d-03bb-4a61-9798-c80a7635f964",
+        "sha256_hash": "e9e9ae7d342a3b75e5f75dbfbd9ed5b415978dd046c5273ced24afd87c6cd9e4",
+        "content_type": "video/mp4",
+        "size": 859794,
+        "created_date": "2026-07-19T14:19:04.321Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/41b7b754-cc14-4e1e-a59a-57c2d0ffca5c/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/41b7b754-cc14-4e1e-a59a-57c2d0ffca5c/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857224624Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 859794,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R05.mp4",
+      "id": "065c44d1-60e4-4b9e-be37-45a5c3382ee3",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "1ea44816-2362-4c3b-af5b-c3a0a35a1aa4",
+        "sha256_hash": "c7ff1d2103fdedcddb044a96997f9456b4c02d7e31da4136f232b3b271dc6281",
+        "content_type": "video/mp4",
+        "size": 832398,
+        "created_date": "2026-07-19T14:19:03.737Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/065c44d1-60e4-4b9e-be37-45a5c3382ee3/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/065c44d1-60e4-4b9e-be37-45a5c3382ee3/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857237504Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 832398,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R06.mp4",
+      "id": "cb57f347-74bd-4365-9d5a-4b0da40b9d87",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "187c49e8-b7ba-4ea1-b1b9-e0994cba1530",
+        "sha256_hash": "5eb96368237467b5e7697eb56bed36db383bcb0c98922a0599d56d5d90f45366",
+        "content_type": "video/mp4",
+        "size": 819145,
+        "created_date": "2026-07-19T14:19:03.787Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cb57f347-74bd-4365-9d5a-4b0da40b9d87/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cb57f347-74bd-4365-9d5a-4b0da40b9d87/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857247124Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 819145,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R07.mp4",
+      "id": "33c95d1c-7921-4c31-9274-5c019fea6e35",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "ccb1fb81-5f97-442b-8b8a-802cf785614d",
+        "sha256_hash": "f33631e17430d0e80fb231668f9f298164d07fb8f456de594b550f65e56514cc",
+        "content_type": "video/mp4",
+        "size": 920581,
+        "created_date": "2026-07-19T14:19:04.369Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/33c95d1c-7921-4c31-9274-5c019fea6e35/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/33c95d1c-7921-4c31-9274-5c019fea6e35/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857255804Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 920581,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R08.mp4",
+      "id": "cab2ce49-251e-4482-8b3a-04b2f4bb0f37",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "63a36ccf-1657-43df-a5f8-f4042bc7201d",
+        "sha256_hash": "ec553c87213451d79f66ae04ebdfd4378ec847fafe8d9023238d902f8eee40e9",
+        "content_type": "video/mp4",
+        "size": 1041824,
+        "created_date": "2026-07-19T14:19:03.956Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cab2ce49-251e-4482-8b3a-04b2f4bb0f37/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cab2ce49-251e-4482-8b3a-04b2f4bb0f37/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857264525Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 1041824,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R09.mp4",
+      "id": "f9e5251e-756f-4878-b47c-a9c0374f6241",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "45803b3d-f599-441a-bc47-aa35221d9986",
+        "sha256_hash": "bdb6d6c9209642d731f99498f4c33a04e78e8f9533881df3d7cc8c0039e563aa",
+        "content_type": "video/mp4",
+        "size": 1006241,
+        "created_date": "2026-07-19T14:19:03.933Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f9e5251e-756f-4878-b47c-a9c0374f6241/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f9e5251e-756f-4878-b47c-a9c0374f6241/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857273705Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 1006241,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R10.mp4",
+      "id": "33234443-2b6f-4633-8f5c-8731724ec78d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "689f0734-82a3-4cf5-aa21-74b1d4b638d0",
+        "sha256_hash": "c26fa9a361072fee056f3bb9c38f6765278470d467f77e724b03522d4d9d1bf6",
+        "content_type": "video/mp4",
+        "size": 855280,
+        "created_date": "2026-07-19T14:19:04.343Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/33234443-2b6f-4633-8f5c-8731724ec78d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/33234443-2b6f-4633-8f5c-8731724ec78d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857281955Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 855280,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R11.mp4",
+      "id": "a3fe9ffd-ad78-41e8-b9c2-8a4d673ccd36",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "b75c4fa1-dc64-427a-8398-54c97ca65edd",
+        "sha256_hash": "fc3adc0a6d7dcde2c12dba4ab15e5b8c79ac27df79066ff3739d50cd5a29e3a2",
+        "content_type": "video/mp4",
+        "size": 868416,
+        "created_date": "2026-07-19T14:19:07.018Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a3fe9ffd-ad78-41e8-b9c2-8a4d673ccd36/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a3fe9ffd-ad78-41e8-b9c2-8a4d673ccd36/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857291025Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 868416,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R12.mp4",
+      "id": "4231344f-dffa-43ba-a7cb-f3fabd806710",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "2f26426d-1c23-472c-9630-319c7460db9b",
+        "sha256_hash": "32c1e00ba9193fc3b2277ec61bc2d7bd831f03ffb2b552c8ae8a8f9d8e6889ef",
+        "content_type": "video/mp4",
+        "size": 858435,
+        "created_date": "2026-07-19T14:19:07.044Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4231344f-dffa-43ba-a7cb-f3fabd806710/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4231344f-dffa-43ba-a7cb-f3fabd806710/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857299545Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 858435,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R13.mp4",
+      "id": "25392556-ed45-4e7f-9c41-d08dee27071a",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "cf334095-91e0-4cea-aba9-e7bdb74f235b",
+        "sha256_hash": "7ac3bca2a6e804a45d908a9fef5e40a559ed048942f817401ad7a08ac9997f8b",
+        "content_type": "video/mp4",
+        "size": 791841,
+        "created_date": "2026-07-19T14:19:07.552Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/25392556-ed45-4e7f-9c41-d08dee27071a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/25392556-ed45-4e7f-9c41-d08dee27071a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857308085Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 791841,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R14.mp4",
+      "id": "a58e132d-7c12-484d-96b5-46a11bfb628d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "44d48bbe-6402-4a7f-afff-4c909fb5d03e",
+        "sha256_hash": "c5bd39ff851d5636dce8a114d329abda033b0345ed6467c62a4fd6a1f9735767",
+        "content_type": "video/mp4",
+        "size": 871773,
+        "created_date": "2026-07-19T14:19:08.193Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a58e132d-7c12-484d-96b5-46a11bfb628d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a58e132d-7c12-484d-96b5-46a11bfb628d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857322645Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 871773,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R15.mp4",
+      "id": "1edf12c0-7c46-4ff5-98fe-bd83a915575d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "966879c3-5a62-482b-b3ec-7e84c1a52bdb",
+        "sha256_hash": "f06be9f8597d9247dc2629a2b123c8868e32bccffc1fd7a242563dd2e387690d",
+        "content_type": "video/mp4",
+        "size": 882758,
+        "created_date": "2026-07-19T14:19:08.31Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/1edf12c0-7c46-4ff5-98fe-bd83a915575d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/1edf12c0-7c46-4ff5-98fe-bd83a915575d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857331466Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 882758,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R16.mp4",
+      "id": "fe917f4c-c5d9-467e-a051-19edb3e04b83",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "a6d4d215-a3a2-4c62-b5a3-b91663691da3",
+        "sha256_hash": "b73aa1d9b4103ca09c549e64be9686f98d82dc8285a39a59c97a920a8e493243",
+        "content_type": "video/mp4",
+        "size": 965630,
+        "created_date": "2026-07-19T14:19:08.357Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fe917f4c-c5d9-467e-a051-19edb3e04b83/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fe917f4c-c5d9-467e-a051-19edb3e04b83/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857340166Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 965630,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R17.mp4",
+      "id": "19e4a4c3-dc85-4de7-be6f-3ee30409bbef",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "b4fb5ffa-1cf3-4a8b-9794-14324b380ea5",
+        "sha256_hash": "340d8b637c52ecb546b84490f4e304a35987cd01f03ab72ddc37f0cfebd17604",
+        "content_type": "video/mp4",
+        "size": 900076,
+        "created_date": "2026-07-19T14:19:08.473Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/19e4a4c3-dc85-4de7-be6f-3ee30409bbef/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/19e4a4c3-dc85-4de7-be6f-3ee30409bbef/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857349126Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 900076,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R18.mp4",
+      "id": "d9140334-cb48-45f0-8a41-d1071b7d961f",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "4e9b5c46-3e27-4044-9f37-8ec8ad64e732",
+        "sha256_hash": "4760532304ce60d7ed5e69408866e310ed93db5b6812e893af0b62d3670ab475",
+        "content_type": "video/mp4",
+        "size": 865994,
+        "created_date": "2026-07-19T14:19:08.639Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d9140334-cb48-45f0-8a41-d1071b7d961f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d9140334-cb48-45f0-8a41-d1071b7d961f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857358996Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 865994,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R19.mp4",
+      "id": "0b660c7d-c3bc-4c21-aa9c-14a9c71b767a",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "cf242f98-71f3-47bd-885e-c231da68f12e",
+        "sha256_hash": "8c51b59007814aaadd74dcb77d191a0174eb16b6da05de88c699089f39b3aec5",
+        "content_type": "video/mp4",
+        "size": 1034825,
+        "created_date": "2026-07-19T14:19:09.496Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0b660c7d-c3bc-4c21-aa9c-14a9c71b767a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0b660c7d-c3bc-4c21-aa9c-14a9c71b767a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857367466Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 1034825,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R20.mp4",
+      "id": "963fbd8a-5d6b-4549-97e5-0e861630f504",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "31dd3dca-2314-4392-ad0c-8b7c3005ceb1",
+        "sha256_hash": "1c0fe80123fe5ab0cc6c4629f70c923c20f1b1a3615c6051a3d2ed4b5dd5521e",
+        "content_type": "video/mp4",
+        "size": 904503,
+        "created_date": "2026-07-19T14:19:09.251Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/963fbd8a-5d6b-4549-97e5-0e861630f504/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/963fbd8a-5d6b-4549-97e5-0e861630f504/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857375856Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 904503,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R21.mp4",
+      "id": "ccffb71a-1642-48ac-a7ca-be95f9d8530e",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "45c4cff1-cbb9-49de-9b88-24741408390a",
+        "sha256_hash": "ffb26e58d25020d6a88090e9c73b784f882c5275c240070c2fe8d8fa02fe5300",
+        "content_type": "video/mp4",
+        "size": 1012159,
+        "created_date": "2026-07-19T14:19:10.03Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ccffb71a-1642-48ac-a7ca-be95f9d8530e/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ccffb71a-1642-48ac-a7ca-be95f9d8530e/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857384576Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 1012159,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R22.mp4",
+      "id": "fae67075-dd66-484c-8024-d74b3ac26cea",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "9de32c99-188d-465f-a542-6d58106c58f2",
+        "sha256_hash": "4d30300dc64fb6c12ebefb853109cd10c1177b15406711897a5fdbc64c133840",
+        "content_type": "video/mp4",
+        "size": 918696,
+        "created_date": "2026-07-19T14:19:10.085Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fae67075-dd66-484c-8024-d74b3ac26cea/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fae67075-dd66-484c-8024-d74b3ac26cea/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857393027Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 918696,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R23.mp4",
+      "id": "785b5c90-dd75-4172-8b96-ab0eb498b11c",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "cedf3179-5712-4877-ba2e-52a9fabaa5f9",
+        "sha256_hash": "aed345cc36e5468fc27816a1d9944721f465f2bb5d9cc24ccbfbaa80dd991fc5",
+        "content_type": "video/mp4",
+        "size": 885188,
+        "created_date": "2026-07-19T14:19:10.139Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/785b5c90-dd75-4172-8b96-ab0eb498b11c/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/785b5c90-dd75-4172-8b96-ab0eb498b11c/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857404937Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 885188,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S01_R24.mp4",
+      "id": "5ccdfa50-c21c-4984-afba-51e4fac8cf25",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "ff4ef87a-9a9c-4344-a6a3-e85dd5d6d662",
+        "sha256_hash": "c5836b0b1c1b7674ba87971521ebf06e554efc5175b0ac3d8864f9a67e19e662",
+        "content_type": "video/mp4",
+        "size": 1013131,
+        "created_date": "2026-07-19T14:19:10.378Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/5ccdfa50-c21c-4984-afba-51e4fac8cf25/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/5ccdfa50-c21c-4984-afba-51e4fac8cf25/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857413687Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 1013131,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R25.mp4",
+      "id": "77974d3d-acf0-4ae7-b16c-10d791d13277",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "13f5c82e-1c9e-49aa-badb-eab28491fa34",
+        "sha256_hash": "fe52dc59ddf08bbc047747f33275d84d6866f6d77a9651cbc4f8ffbcb79878a9",
+        "content_type": "video/mp4",
+        "size": 541338,
+        "created_date": "2026-07-19T14:19:10.157Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/77974d3d-acf0-4ae7-b16c-10d791d13277/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/77974d3d-acf0-4ae7-b16c-10d791d13277/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857422157Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 541338,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R26.mp4",
+      "id": "d44ed9c5-39aa-4bb4-bcd9-9aaf201a81d0",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "a33f680b-e393-4e54-9165-7869263e0e09",
+        "sha256_hash": "cb548369f291b2567b81462f344000aa4c6b6443c8a32073597b95fb67723a3a",
+        "content_type": "video/mp4",
+        "size": 534638,
+        "created_date": "2026-07-19T14:19:10.815Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d44ed9c5-39aa-4bb4-bcd9-9aaf201a81d0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d44ed9c5-39aa-4bb4-bcd9-9aaf201a81d0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857435937Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 534638,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R27.mp4",
+      "id": "40e9b1d7-7cca-442f-bfd8-3f7af3f04dea",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "02a4b159-5ab7-4c28-b6e1-80bceae2f0ea",
+        "sha256_hash": "a3c10f3592d09731280b9f00f1932ff1e6d65170e9c4fee92320170ff60ace9d",
+        "content_type": "video/mp4",
+        "size": 568084,
+        "created_date": "2026-07-19T14:19:10.848Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/40e9b1d7-7cca-442f-bfd8-3f7af3f04dea/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/40e9b1d7-7cca-442f-bfd8-3f7af3f04dea/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857444077Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 568084,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R28.mp4",
+      "id": "b64d0376-37cb-4fb2-8ba9-bd1bcf5bbfc9",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "0b5bfb27-b3a5-42a5-b05b-79a6845263d9",
+        "sha256_hash": "94582cc8bf8b49fa47e013fc382ca81186acf030528dfd810236919c20403ba2",
+        "content_type": "video/mp4",
+        "size": 565573,
+        "created_date": "2026-07-19T14:19:10.881Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b64d0376-37cb-4fb2-8ba9-bd1bcf5bbfc9/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b64d0376-37cb-4fb2-8ba9-bd1bcf5bbfc9/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857453548Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 565573,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R29.mp4",
+      "id": "a82b6c18-eb63-4706-a5d9-4fb08d36f0ad",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "3e32cc6b-d21f-4dfb-b257-184ee12ae66a",
+        "sha256_hash": "32aa8a4bb62e8beaa538097a5aad593ae1619d030173437632b5b16fbb5c28cf",
+        "content_type": "video/mp4",
+        "size": 572462,
+        "created_date": "2026-07-19T14:19:11.032Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a82b6c18-eb63-4706-a5d9-4fb08d36f0ad/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a82b6c18-eb63-4706-a5d9-4fb08d36f0ad/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857462438Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 572462,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R30.mp4",
+      "id": "7c27d689-bc8b-4b7a-bbed-b7946e5921ed",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "f39abaf4-36ed-4f5b-a594-967809666f34",
+        "sha256_hash": "eabde52da6e5bd473bd679f604befbf7fb6c0a1d5c3fb291cc90f6fc54da3fe4",
+        "content_type": "video/mp4",
+        "size": 558926,
+        "created_date": "2026-07-19T14:19:11.191Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7c27d689-bc8b-4b7a-bbed-b7946e5921ed/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7c27d689-bc8b-4b7a-bbed-b7946e5921ed/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857471218Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 558926,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R31.mp4",
+      "id": "0a10b390-dee0-43a9-8881-acf547d90ea8",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "3658fcf3-e7dd-4b92-b92a-4bf864436b1f",
+        "sha256_hash": "b2ea98a9ca15401e709d632d2fba16137499c90b88e99c7363efba4addb513b1",
+        "content_type": "video/mp4",
+        "size": 539014,
+        "created_date": "2026-07-19T14:19:11.403Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0a10b390-dee0-43a9-8881-acf547d90ea8/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0a10b390-dee0-43a9-8881-acf547d90ea8/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857480438Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 539014,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R32.mp4",
+      "id": "8cd614e5-d16c-49c5-986c-1c6706c24c46",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "70e225a2-98d2-4eaa-9d71-f713fcf0e8e1",
+        "sha256_hash": "4d7e1baa5bb8f7a63871323a098c556bdb005bcb4f20f514c979835dace71b25",
+        "content_type": "video/mp4",
+        "size": 486095,
+        "created_date": "2026-07-19T14:19:11.688Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8cd614e5-d16c-49c5-986c-1c6706c24c46/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8cd614e5-d16c-49c5-986c-1c6706c24c46/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857491878Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 486095,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R33.mp4",
+      "id": "d6b076e9-d010-40c9-99f9-b3b4c390c049",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "260b0324-f03c-4038-ad46-d6b03730f599",
+        "sha256_hash": "35166b84ba2e30ab1d19570f301ddf52f1960eaba37a472681e813905a83fa7e",
+        "content_type": "video/mp4",
+        "size": 560794,
+        "created_date": "2026-07-19T14:19:12.342Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d6b076e9-d010-40c9-99f9-b3b4c390c049/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d6b076e9-d010-40c9-99f9-b3b4c390c049/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857500948Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 560794,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R34.mp4",
+      "id": "efb2bbbd-f34a-4b44-8f58-03fda5b258dc",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "27b3521a-73fe-4979-a124-5aac4d13bd1f",
+        "sha256_hash": "e261715bc33d72e4cadb31ff87e5bf14fb31c5dc1e724b0f72e2030da2e5af4f",
+        "content_type": "video/mp4",
+        "size": 580498,
+        "created_date": "2026-07-19T14:19:12.319Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/efb2bbbd-f34a-4b44-8f58-03fda5b258dc/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/efb2bbbd-f34a-4b44-8f58-03fda5b258dc/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857509078Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 580498,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S02_R35.mp4",
+      "id": "c3ebb856-7e52-4355-9bef-cce9bbb2644e",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "899ee799-faf8-4351-98e1-db1656c5c354",
+        "sha256_hash": "6dde140dca0666771f4e6e6f3b6056c76028d132a2f8c207b3feb2cc73519b0c",
+        "content_type": "video/mp4",
+        "size": 642557,
+        "created_date": "2026-07-19T14:19:12.364Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c3ebb856-7e52-4355-9bef-cce9bbb2644e/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c3ebb856-7e52-4355-9bef-cce9bbb2644e/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857517689Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 642557,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R36.mp4",
+      "id": "f32a2b1a-bdd5-4c90-a691-316127af915f",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "421508b3-124a-4eea-ac1f-3d0a9ff19a14",
+        "sha256_hash": "3f06bfef1ff29520247c2b82bdd659912f1e3740cdd872c7968e4afe7d6ff0aa",
+        "content_type": "video/mp4",
+        "size": 571210,
+        "created_date": "2026-07-19T14:19:12.651Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f32a2b1a-bdd5-4c90-a691-316127af915f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f32a2b1a-bdd5-4c90-a691-316127af915f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857525879Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 571210,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R37.mp4",
+      "id": "d6a3842e-39ac-4602-a015-bcc1c19055fb",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "bdbf2eaa-f258-440f-9d8f-53d3f73f90d0",
+        "sha256_hash": "ee280eb86030bb1a80074665986f77b3102a70bc21f4ff72557435e236fdb22e",
+        "content_type": "video/mp4",
+        "size": 613389,
+        "created_date": "2026-07-19T14:19:12.635Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d6a3842e-39ac-4602-a015-bcc1c19055fb/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d6a3842e-39ac-4602-a015-bcc1c19055fb/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857532219Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 613389,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R38.mp4",
+      "id": "8296d1f7-e63d-49f7-8deb-32233efddbbd",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "82dbb775-661d-4306-a48a-dab516c495ea",
+        "sha256_hash": "e5a17a427bd6bfb179c8154b18dbf985650fc73179cb3b42b1c2f8cf08ab81a1",
+        "content_type": "video/mp4",
+        "size": 601115,
+        "created_date": "2026-07-19T14:19:15.218Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8296d1f7-e63d-49f7-8deb-32233efddbbd/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8296d1f7-e63d-49f7-8deb-32233efddbbd/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857538229Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 601115,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R39.mp4",
+      "id": "149df33f-27d4-4f10-a3b2-f4773eae460b",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "64e5124a-b756-4605-aaa7-9a62772159c1",
+        "sha256_hash": "976d1ad8ed2da812e4a1c92199cf56936ddae421ea955f913ccd96b65cf0db17",
+        "content_type": "video/mp4",
+        "size": 433704,
+        "created_date": "2026-07-19T14:19:15.094Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/149df33f-27d4-4f10-a3b2-f4773eae460b/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/149df33f-27d4-4f10-a3b2-f4773eae460b/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857544359Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 433704,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R40.mp4",
+      "id": "657317cc-86d9-4913-a65e-67ff2a7bc4b0",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "1cb25adb-a406-45f1-b4b7-b2fc11cd5cc5",
+        "sha256_hash": "8dfec5debe05cf65baf34b11b5cc23e5f572b2b17925623dea37c76aeb32ce17",
+        "content_type": "video/mp4",
+        "size": 575729,
+        "created_date": "2026-07-19T14:19:15.237Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/657317cc-86d9-4913-a65e-67ff2a7bc4b0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/657317cc-86d9-4913-a65e-67ff2a7bc4b0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857550499Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 575729,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R41.mp4",
+      "id": "acf9841b-b90e-44fa-ba91-fa4b26135dbe",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "aff104d6-4b57-460c-a4a6-1edc035c93e5",
+        "sha256_hash": "e93e1aeec85c4d5942ce57d18681389aa3fcba16959907ac99c7f6ff52f33801",
+        "content_type": "video/mp4",
+        "size": 606718,
+        "created_date": "2026-07-19T14:19:15.474Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/acf9841b-b90e-44fa-ba91-fa4b26135dbe/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/acf9841b-b90e-44fa-ba91-fa4b26135dbe/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857558519Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 606718,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R42.mp4",
+      "id": "f98057e2-52a5-4a2a-8eaf-eff22d275068",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "f8cf2b9a-5893-4d9f-a3ec-2eaef37005c6",
+        "sha256_hash": "5dffc2d3290d54e776c817e16b9ed79f162559f972ef3ba76bded8e3013debcd",
+        "content_type": "video/mp4",
+        "size": 411250,
+        "created_date": "2026-07-19T14:19:15.151Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f98057e2-52a5-4a2a-8eaf-eff22d275068/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f98057e2-52a5-4a2a-8eaf-eff22d275068/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857564749Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 411250,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S03_R43.mp4",
+      "id": "ec24b1da-0ff1-493e-ba80-d957d23355dc",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "1b0f718c-b6b6-4f56-b3a5-20987eee41df",
+        "sha256_hash": "e640150fae5269faf4641dc1e9263f6d1ef4d14a350e48846c597dea34ea3710",
+        "content_type": "video/mp4",
+        "size": 404469,
+        "created_date": "2026-07-19T14:19:16.496Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ec24b1da-0ff1-493e-ba80-d957d23355dc/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ec24b1da-0ff1-493e-ba80-d957d23355dc/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857571229Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 404469,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R01.mp4",
+      "id": "a340ce6a-fb16-49e1-9057-dcbf51d996ef",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "1a959613-af68-4d99-9db7-c66227003cac",
+        "sha256_hash": "a45c7186f109df4b79c35d051a9094fd0fd44237879a98b5f8681ab3d9732f8b",
+        "content_type": "video/mp4",
+        "size": 558713,
+        "created_date": "2026-07-19T14:19:17.549Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a340ce6a-fb16-49e1-9057-dcbf51d996ef/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a340ce6a-fb16-49e1-9057-dcbf51d996ef/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85757733Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 558713,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R02.mp4",
+      "id": "88820ea1-8475-4efe-807e-e941f557f3e9",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "96394105-b9f7-414e-804e-81775cbe93e9",
+        "sha256_hash": "a82946e4d4a868ae82c2230d1b8ca7cfb852ec509845b5eb65e892edbea4ab2b",
+        "content_type": "video/mp4",
+        "size": 581829,
+        "created_date": "2026-07-19T14:19:18.098Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/88820ea1-8475-4efe-807e-e941f557f3e9/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/88820ea1-8475-4efe-807e-e941f557f3e9/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85758322Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 581829,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R03.mp4",
+      "id": "183856cf-e3e2-4a74-8bc5-75bf7c1464eb",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "160e322d-f243-4348-81b0-2b9f4b3b8c77",
+        "sha256_hash": "2221ec40f552102026f7b1218abfd998f2e4b1cb8ee6f15d47a3e417e0b79c05",
+        "content_type": "video/mp4",
+        "size": 565821,
+        "created_date": "2026-07-19T14:19:18.601Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/183856cf-e3e2-4a74-8bc5-75bf7c1464eb/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/183856cf-e3e2-4a74-8bc5-75bf7c1464eb/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85758933Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 565821,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R04.mp4",
+      "id": "75b7c3c4-431e-4db6-b9d1-4f204d51fc5c",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "c73ee1aa-af48-4725-b4b0-edf9184c73b3",
+        "sha256_hash": "673e0e3594c01a4c0897cc077384bace8e82ebf2cd4b246b2c3393ee51e669db",
+        "content_type": "video/mp4",
+        "size": 609892,
+        "created_date": "2026-07-19T14:19:19.109Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/75b7c3c4-431e-4db6-b9d1-4f204d51fc5c/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/75b7c3c4-431e-4db6-b9d1-4f204d51fc5c/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85759547Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 609892,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R05.mp4",
+      "id": "011657f7-008d-4934-ab0d-e8cf32e7e4da",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "be821aa1-c983-48ef-8f98-4f62bbc8b9c0",
+        "sha256_hash": "59fca6cdc5e130aac4d521c13af3094fa98458c6fada0f73d3ea9db637a08539",
+        "content_type": "video/mp4",
+        "size": 576279,
+        "created_date": "2026-07-19T14:19:23.556Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/011657f7-008d-4934-ab0d-e8cf32e7e4da/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/011657f7-008d-4934-ab0d-e8cf32e7e4da/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85760167Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 576279,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R06.mp4",
+      "id": "73a762ed-2a17-4912-889f-0d6f0005021f",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "60d8ee77-b183-47cd-8b7c-58ba0c417627",
+        "sha256_hash": "a8a09dc99d86f60fcd068b751b7d8f8a5394663b8021c382dd24a072c0539935",
+        "content_type": "video/mp4",
+        "size": 630563,
+        "created_date": "2026-07-19T14:19:23.917Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/73a762ed-2a17-4912-889f-0d6f0005021f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/73a762ed-2a17-4912-889f-0d6f0005021f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85760748Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 630563,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R07.mp4",
+      "id": "0d9e97d8-e2cf-41ed-8202-0f065d18f680",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "32e00080-7e39-4528-9920-7ac1e174642e",
+        "sha256_hash": "3e442cedc94b1257c79b4db730136644ad6ea9d9786a4e3ba8e9f441ec2156d9",
+        "content_type": "video/mp4",
+        "size": 577161,
+        "created_date": "2026-07-19T14:19:23.597Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0d9e97d8-e2cf-41ed-8202-0f065d18f680/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0d9e97d8-e2cf-41ed-8202-0f065d18f680/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85761645Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 577161,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R08.mp4",
+      "id": "31ddf64e-9f45-4c48-bbb2-eb499b4d2eee",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "cfceba01-24bd-47b4-b95d-833936d38bfb",
+        "sha256_hash": "1dca9ab23f99bffb0fb744977b17a5efc201cdb7b1a87a2ab1196b1cad16099b",
+        "content_type": "video/mp4",
+        "size": 646955,
+        "created_date": "2026-07-19T14:19:23.894Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/31ddf64e-9f45-4c48-bbb2-eb499b4d2eee/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/31ddf64e-9f45-4c48-bbb2-eb499b4d2eee/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85762278Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 646955,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R09.mp4",
+      "id": "cede17d8-9e68-4403-9fc9-b750df04b702",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "e1326dd6-6019-4211-8dd5-4d1208a27db7",
+        "sha256_hash": "67efee33239dbbaa492d469929a1fa983d16a558188fd1c3487de02bd4066015",
+        "content_type": "video/mp4",
+        "size": 587399,
+        "created_date": "2026-07-19T14:19:24.233Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cede17d8-9e68-4403-9fc9-b750df04b702/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cede17d8-9e68-4403-9fc9-b750df04b702/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85762926Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 587399,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S04_R10.mp4",
+      "id": "51133249-d61e-498d-9157-95df0a7ef674",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "8d776d94-3682-4f2f-826e-c40788b3acd2",
+        "sha256_hash": "0ea04f37a283dd1278996bdb52fefea66913448d2e2a83297e8b979d8aad3b3e",
+        "content_type": "video/mp4",
+        "size": 593708,
+        "created_date": "2026-07-19T14:19:24.425Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/51133249-d61e-498d-9157-95df0a7ef674/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/51133249-d61e-498d-9157-95df0a7ef674/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.8576353Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 593708,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R44.mp4",
+      "id": "a528502c-e3fe-453f-b9f7-5682924b5c82",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "e7b640c0-044d-4e69-bfb3-80ee6a0dac91",
+        "sha256_hash": "7da951a09535756dd752a1daa888373db250111215d26a4e765c55ed66afc750",
+        "content_type": "video/mp4",
+        "size": 547554,
+        "created_date": "2026-07-19T14:19:25.595Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a528502c-e3fe-453f-b9f7-5682924b5c82/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a528502c-e3fe-453f-b9f7-5682924b5c82/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857641751Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 547554,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R45.mp4",
+      "id": "bf4dc016-f27f-4e39-8df7-1260919f8419",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "4444998b-0fa2-4426-958c-708aeb6bed77",
+        "sha256_hash": "cc0a98ec3759abeed8e35f1577dfabf75fa6df730cfa04ba2b6db818003cf67f",
+        "content_type": "video/mp4",
+        "size": 527621,
+        "created_date": "2026-07-19T14:19:25.922Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/bf4dc016-f27f-4e39-8df7-1260919f8419/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/bf4dc016-f27f-4e39-8df7-1260919f8419/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857647851Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 527621,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R46.mp4",
+      "id": "2df80a3a-fcdc-4013-aff3-c6c58646e5f7",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "77f65cb8-cb06-4cf6-b9d2-9d6fab889ba0",
+        "sha256_hash": "ff83e25f0e138658bbfd527edf1a8401194bed559af72fa2bc1cff222761ab13",
+        "content_type": "video/mp4",
+        "size": 584598,
+        "created_date": "2026-07-19T14:19:26.537Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2df80a3a-fcdc-4013-aff3-c6c58646e5f7/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2df80a3a-fcdc-4013-aff3-c6c58646e5f7/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857653931Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 584598,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R47.mp4",
+      "id": "c438061e-67be-4429-a478-477680ce3c6d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "8548eaa5-c7f0-45c5-b1d2-fa7ce6c33b5b",
+        "sha256_hash": "25e0e71f5f76092c6ce486f10c93c367e1c32fc22a52c743ffe1fb5910e0a697",
+        "content_type": "video/mp4",
+        "size": 520143,
+        "created_date": "2026-07-19T14:19:26.613Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c438061e-67be-4429-a478-477680ce3c6d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c438061e-67be-4429-a478-477680ce3c6d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857660271Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 520143,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R48.mp4",
+      "id": "f85dee3b-3800-4916-b2ec-3eaec3a6d2a0",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "3da2e766-d146-4149-b787-ca1b0df4ba27",
+        "sha256_hash": "1539142db9a4acdd9995a92643490cc68c6354614ff7d7d2f197ad8c11dffd38",
+        "content_type": "video/mp4",
+        "size": 559687,
+        "created_date": "2026-07-19T14:19:28.601Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f85dee3b-3800-4916-b2ec-3eaec3a6d2a0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f85dee3b-3800-4916-b2ec-3eaec3a6d2a0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857666331Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 559687,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R49.mp4",
+      "id": "ecd21a49-bf25-4e1e-a1cb-03f3935acbc3",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "f63fb516-f215-4f5f-9d29-631461596fb1",
+        "sha256_hash": "a04df2ea15ddfe848810c70620a9ff063425b83532bdc2fb3f25c4564373d367",
+        "content_type": "video/mp4",
+        "size": 502735,
+        "created_date": "2026-07-19T14:19:28.169Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ecd21a49-bf25-4e1e-a1cb-03f3935acbc3/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ecd21a49-bf25-4e1e-a1cb-03f3935acbc3/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857673591Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 502735,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R50.mp4",
+      "id": "24482e5a-bba4-4b89-af2f-3517d87d9d72",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "8d069979-b2bf-4dd6-b4bc-6fa461ff1a20",
+        "sha256_hash": "0d16e17a41f40e21aef40f7fe0a3933153cb057232335bfe1fb11b38d585e0f3",
+        "content_type": "video/mp4",
+        "size": 458585,
+        "created_date": "2026-07-19T14:19:28.189Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/24482e5a-bba4-4b89-af2f-3517d87d9d72/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/24482e5a-bba4-4b89-af2f-3517d87d9d72/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857679671Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 458585,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R51.mp4",
+      "id": "ac240445-c705-4a45-b469-d39f899a9c14",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "e341d706-34c1-498e-9559-745574e43e52",
+        "sha256_hash": "44d8d2f2c8e3b1214521cfe5c10ffbb02b2b5289ee3845529e87f3688a9ebdc6",
+        "content_type": "video/mp4",
+        "size": 587246,
+        "created_date": "2026-07-19T14:19:28.959Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ac240445-c705-4a45-b469-d39f899a9c14/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ac240445-c705-4a45-b469-d39f899a9c14/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857685721Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 587246,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R52.mp4",
+      "id": "239cbebc-e793-4bf7-a370-15422e200a7d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "f59a654a-c3e6-45b3-99b6-84e6890e9cd1",
+        "sha256_hash": "12d4a60cf84ed3bce61187b2f1fabbe867f4301472afaa85301b474144de24fc",
+        "content_type": "video/mp4",
+        "size": 581989,
+        "created_date": "2026-07-19T14:19:29.323Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/239cbebc-e793-4bf7-a370-15422e200a7d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/239cbebc-e793-4bf7-a370-15422e200a7d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857691751Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 581989,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S05_R53.mp4",
+      "id": "ea2a49b2-18f6-4890-9c1f-2eb0de37b543",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "85753557-e358-4e1b-bc57-d5107934fa82",
+        "sha256_hash": "75ca726e65e663fb8e07cc177da0711b9cb23888e59f2adb94d9eecd44cefc9a",
+        "content_type": "video/mp4",
+        "size": 588486,
+        "created_date": "2026-07-19T14:19:29.464Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ea2a49b2-18f6-4890-9c1f-2eb0de37b543/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ea2a49b2-18f6-4890-9c1f-2eb0de37b543/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857697801Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 588486,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R54.mp4",
+      "id": "6b4593b9-6622-4fd5-8441-16738370bb16",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "7d950f20-4fce-4b7c-bcdb-df596e7c0270",
+        "sha256_hash": "c28d7db2f05512c6c92033ae480ba0622b61d3f325707aa083aaf8ad95ca1230",
+        "content_type": "video/mp4",
+        "size": 612987,
+        "created_date": "2026-07-19T14:19:30.79Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6b4593b9-6622-4fd5-8441-16738370bb16/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6b4593b9-6622-4fd5-8441-16738370bb16/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857703812Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 612987,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R55.mp4",
+      "id": "de7eb547-42ca-4e4a-bad8-f73a1bc77090",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "7684ce3e-317c-4359-b077-3cc784407c42",
+        "sha256_hash": "a28e600c6c9a7de138580db845662dce9ef2da7ee3f7d1104104dde590d9a2a1",
+        "content_type": "video/mp4",
+        "size": 600832,
+        "created_date": "2026-07-19T14:19:31.187Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/de7eb547-42ca-4e4a-bad8-f73a1bc77090/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/de7eb547-42ca-4e4a-bad8-f73a1bc77090/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857709882Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 600832,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R56.mp4",
+      "id": "8dce31d8-2a4c-4374-8cbe-3a33b59a5011",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "82cb0da3-0ba9-4f77-b52a-18cc5c2ffcc7",
+        "sha256_hash": "7ffe26b4cba0a9f054d538514c1c8d3fd7ee830dd5b76f2ee47984019a5d00fd",
+        "content_type": "video/mp4",
+        "size": 583506,
+        "created_date": "2026-07-19T14:19:31.389Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8dce31d8-2a4c-4374-8cbe-3a33b59a5011/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8dce31d8-2a4c-4374-8cbe-3a33b59a5011/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857715772Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 583506,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R57.mp4",
+      "id": "cd50c27e-e9f7-4939-b6bb-1bb0522f0641",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "1b36ebbc-9957-4e2b-bbb5-cd537c294ece",
+        "sha256_hash": "364908f5fb84564315fc3aee4b3b54a0e2aadf9e86eacf8ec824e77db44e45e3",
+        "content_type": "video/mp4",
+        "size": 653800,
+        "created_date": "2026-07-19T14:19:31.835Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cd50c27e-e9f7-4939-b6bb-1bb0522f0641/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cd50c27e-e9f7-4939-b6bb-1bb0522f0641/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857721862Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 653800,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R58.mp4",
+      "id": "3cab00c3-1f9f-4a36-94d0-f2ed453cbe70",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "76f1ca73-8073-404d-ac1e-c315e23b7e2e",
+        "sha256_hash": "24d9b7b86af16d4cf2e3d5cda421f0a720986cefa985f6cd593090fd757406a1",
+        "content_type": "video/mp4",
+        "size": 583613,
+        "created_date": "2026-07-19T14:19:32.715Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3cab00c3-1f9f-4a36-94d0-f2ed453cbe70/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3cab00c3-1f9f-4a36-94d0-f2ed453cbe70/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857728562Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 583613,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R59.mp4",
+      "id": "52ee238c-ad87-42b9-8c90-2e11a3b9dad9",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "25decfb7-d8ef-494d-b406-5da68e6b1415",
+        "sha256_hash": "074baeb48c4908d2e58e3b237b221b22c8526aa66500be22635ef4a508d4187f",
+        "content_type": "video/mp4",
+        "size": 602880,
+        "created_date": "2026-07-19T14:19:32.893Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/52ee238c-ad87-42b9-8c90-2e11a3b9dad9/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/52ee238c-ad87-42b9-8c90-2e11a3b9dad9/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857734812Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 602880,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R60.mp4",
+      "id": "773cc8b8-3a18-414d-8103-a89f46a79c41",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "4c6d7077-ab9b-4a44-a053-182bbb53b574",
+        "sha256_hash": "949eed8ce92eace471f228cf87ef0ce57ab0d6fa5c447b70bc66f4db91e6918f",
+        "content_type": "video/mp4",
+        "size": 643359,
+        "created_date": "2026-07-19T14:19:33.777Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/773cc8b8-3a18-414d-8103-a89f46a79c41/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/773cc8b8-3a18-414d-8103-a89f46a79c41/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857740722Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 643359,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R61.mp4",
+      "id": "eb200f33-0674-41b1-9818-07ae35eb235d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "31728ec9-2774-4104-bd2b-b70c0b04a683",
+        "sha256_hash": "f816b513bb816eac8078566937ce9e8f946211369b279d600da01f5b790d7c38",
+        "content_type": "video/mp4",
+        "size": 592746,
+        "created_date": "2026-07-19T14:19:34.072Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/eb200f33-0674-41b1-9818-07ae35eb235d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/eb200f33-0674-41b1-9818-07ae35eb235d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857746692Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 592746,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R62.mp4",
+      "id": "bfa5fd3c-d6b0-4895-be6d-b4a902647f7c",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "c10c6747-efc4-43ed-abe1-927b98d1554c",
+        "sha256_hash": "aed9a6804aee857ddfb7a6ff09ba71fc4ee3d4c0c212e7a2f9b4a241c309b151",
+        "content_type": "video/mp4",
+        "size": 536070,
+        "created_date": "2026-07-19T14:19:33.755Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/bfa5fd3c-d6b0-4895-be6d-b4a902647f7c/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/bfa5fd3c-d6b0-4895-be6d-b4a902647f7c/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857752632Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 536070,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S06_R63.mp4",
+      "id": "dd2688aa-7efe-410a-afc2-f0f4be61c505",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "16feeeb4-8249-41f3-ad01-d40afd6465b7",
+        "sha256_hash": "c42a21f6a9d75328148643d00a3b9afb026bc98941adad643bba7c0665cfb3b3",
+        "content_type": "video/mp4",
+        "size": 644832,
+        "created_date": "2026-07-19T14:19:34.76Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/dd2688aa-7efe-410a-afc2-f0f4be61c505/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/dd2688aa-7efe-410a-afc2-f0f4be61c505/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857758712Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 644832,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R11.mp4",
+      "id": "db615e02-5ace-4f15-a636-3b70320ed325",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "9650cef2-8bd0-44bd-b4a6-40115da5c459",
+        "sha256_hash": "2ccf15ef900487b602ddce320f9dbbaf0736fe081136f79244495e83e151b969",
+        "content_type": "video/mp4",
+        "size": 735225,
+        "created_date": "2026-07-19T14:19:37.593Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/db615e02-5ace-4f15-a636-3b70320ed325/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/db615e02-5ace-4f15-a636-3b70320ed325/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857764613Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 735225,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R12.mp4",
+      "id": "6cc0f14e-2034-4157-8528-e1644ca7e479",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "cbd4c36e-9fc4-422f-83ac-2aa1342226d2",
+        "sha256_hash": "0c230663252133567f3b9bfa657ffafa5964806e024f585ad26c639053241bc5",
+        "content_type": "video/mp4",
+        "size": 760638,
+        "created_date": "2026-07-19T14:19:39.28Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6cc0f14e-2034-4157-8528-e1644ca7e479/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6cc0f14e-2034-4157-8528-e1644ca7e479/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857770623Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 760638,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R13.mp4",
+      "id": "eebd13f2-3ba4-4dfe-9817-c867bd3da204",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "7834806b-5617-4260-ad83-6cdd13abe69a",
+        "sha256_hash": "64e0eceb0c88bb0962629ae327895672d786ec268a9e77f25318dad35309c292",
+        "content_type": "video/mp4",
+        "size": 761118,
+        "created_date": "2026-07-19T14:19:39.636Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/eebd13f2-3ba4-4dfe-9817-c867bd3da204/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/eebd13f2-3ba4-4dfe-9817-c867bd3da204/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857776693Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 761118,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R14.mp4",
+      "id": "2715bde3-5154-42e6-a591-cb9c5faac12c",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "8e7e84f0-7777-4c47-9812-fc621ff06176",
+        "sha256_hash": "5cc4e850cba7837c80633f3583941321401a573188fb0b6e62265baa43fbcfd8",
+        "content_type": "video/mp4",
+        "size": 818409,
+        "created_date": "2026-07-19T14:19:40.293Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2715bde3-5154-42e6-a591-cb9c5faac12c/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2715bde3-5154-42e6-a591-cb9c5faac12c/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857782813Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 818409,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R15.mp4",
+      "id": "d98e2c35-1241-43ae-9018-7dd1086e918e",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "81856989-cdf3-417d-99b3-9612137ba2a9",
+        "sha256_hash": "2f7a6cb8a38a6fac591f5a93ee042abe3992482d95133f5a57e3249744481620",
+        "content_type": "video/mp4",
+        "size": 705051,
+        "created_date": "2026-07-19T14:19:40.646Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d98e2c35-1241-43ae-9018-7dd1086e918e/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d98e2c35-1241-43ae-9018-7dd1086e918e/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857789833Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 705051,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R16.mp4",
+      "id": "49fdf9f8-8000-4d22-88c6-83397be70f18",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "af385eb7-15e3-40b5-83c8-53ff1637402a",
+        "sha256_hash": "11abcc7c56eff7efd459c17fa47ebc6e5348bef197c2358f17168164b4c40589",
+        "content_type": "video/mp4",
+        "size": 755129,
+        "created_date": "2026-07-19T14:19:41.081Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/49fdf9f8-8000-4d22-88c6-83397be70f18/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/49fdf9f8-8000-4d22-88c6-83397be70f18/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857795683Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 755129,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R17.mp4",
+      "id": "dbf3314f-b5c9-4c6c-b9e9-dea00594733d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "f754080d-1563-4b00-b550-a6fbb391e64c",
+        "sha256_hash": "ba0bf79b7bd1361b94fc3933566adad5cafef4fc456fbc48ab820c540e1a3514",
+        "content_type": "video/mp4",
+        "size": 748252,
+        "created_date": "2026-07-19T14:19:41.125Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/dbf3314f-b5c9-4c6c-b9e9-dea00594733d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/dbf3314f-b5c9-4c6c-b9e9-dea00594733d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857801913Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 748252,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R18.mp4",
+      "id": "d4bb1e08-820a-4bc1-804d-dd7e4d887897",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "7487f1e4-87b8-4e8d-9ff8-22e54f163a6a",
+        "sha256_hash": "c6f14299349b6e463c28f84a74a8a06b6db2df255b34f2f9d3e69d2b8777d775",
+        "content_type": "video/mp4",
+        "size": 759757,
+        "created_date": "2026-07-19T14:19:41.104Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d4bb1e08-820a-4bc1-804d-dd7e4d887897/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d4bb1e08-820a-4bc1-804d-dd7e4d887897/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857807903Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 759757,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R19.mp4",
+      "id": "ef1b3dc5-bcb6-42b0-aa02-d0206371b347",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "7ef72eb3-d409-47fe-88e5-4a3ccca4f61b",
+        "sha256_hash": "051e00e93db467d606c952f696d57100eda51fdfa6e876693dbdba9dd5d99826",
+        "content_type": "video/mp4",
+        "size": 733687,
+        "created_date": "2026-07-19T14:19:41.143Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ef1b3dc5-bcb6-42b0-aa02-d0206371b347/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ef1b3dc5-bcb6-42b0-aa02-d0206371b347/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857814053Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 733687,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "GB_S07_R20.mp4",
+      "id": "7443ecb2-40d2-41db-80a5-36e88d46d82d",
+      "folder_id": "7c1966fa-99c0-4b7a-b76f-72ce1386c9f4",
+      "content_details": {
+        "id": "dbf4692c-7ba6-4594-9af7-f2744669d0bc",
+        "sha256_hash": "0154e07f5ca5516157414391eb973378fcdcb76a9516b854bfcb1fe7b2709aa0",
+        "content_type": "video/mp4",
+        "size": 727395,
+        "created_date": "2026-07-19T14:19:41.364Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7443ecb2-40d2-41db-80a5-36e88d46d82d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7443ecb2-40d2-41db-80a5-36e88d46d82d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857820293Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 727395,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R01.mp4",
+      "id": "83f3104d-7dfc-40ce-95a2-92393691d5b3",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "75331ea8-c0d8-4571-956d-57ae8455bd11",
+        "sha256_hash": "d6de1c5e619b0f3f77438a576788c528173d06b1d4eb64013d1bfde82a356bd0",
+        "content_type": "video/mp4",
+        "size": 691219,
+        "created_date": "2026-07-19T14:20:44.046Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/83f3104d-7dfc-40ce-95a2-92393691d5b3/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/83f3104d-7dfc-40ce-95a2-92393691d5b3/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857826244Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 691219,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R02.mp4",
+      "id": "5ecd2e59-aa7f-4b96-bbd0-e4550d44b675",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "78acbd11-9965-4543-b300-0fb241842c13",
+        "sha256_hash": "0271e11079198880dec7e08f6f998976a2564afa27f76f90a9eb99bb122d946a",
+        "content_type": "video/mp4",
+        "size": 680356,
+        "created_date": "2026-07-19T14:20:44.166Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/5ecd2e59-aa7f-4b96-bbd0-e4550d44b675/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/5ecd2e59-aa7f-4b96-bbd0-e4550d44b675/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857832384Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 680356,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R03.mp4",
+      "id": "c738d1d0-1768-4d36-925a-9dfd1cabb7b1",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "8116f7e9-dab3-4426-8a31-2138a2c252d3",
+        "sha256_hash": "87279358ef15d58e5fd3165b351d975c6be445509642da25ff91038831a01220",
+        "content_type": "video/mp4",
+        "size": 764242,
+        "created_date": "2026-07-19T14:20:44.281Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c738d1d0-1768-4d36-925a-9dfd1cabb7b1/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c738d1d0-1768-4d36-925a-9dfd1cabb7b1/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857838444Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 764242,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R04.mp4",
+      "id": "fee8b539-f367-487f-b9b4-11835cfe6623",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "a6a71645-508b-4a22-935d-c670411967b8",
+        "sha256_hash": "f90989d6d8f0d0db0e03b5c237142136b89bddd205de62bb0583a117bf0105eb",
+        "content_type": "video/mp4",
+        "size": 712177,
+        "created_date": "2026-07-19T14:21:19.994Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fee8b539-f367-487f-b9b4-11835cfe6623/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fee8b539-f367-487f-b9b4-11835cfe6623/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857844824Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 712177,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R05.mp4",
+      "id": "71d8a9aa-93b6-4448-ada5-14aae172c458",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "33ba2e02-ccde-4e75-9d20-1eceec02ecaf",
+        "sha256_hash": "56fb14869afb5ac1b60f431c765eb1288d5493b00073ac98f74b204c8666d92c",
+        "content_type": "video/mp4",
+        "size": 819844,
+        "created_date": "2026-07-19T14:20:44.32Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/71d8a9aa-93b6-4448-ada5-14aae172c458/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/71d8a9aa-93b6-4448-ada5-14aae172c458/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857850774Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 819844,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R06.mp4",
+      "id": "e128c24a-679e-4884-8233-40b07ad22e60",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "0ed5baf3-3910-4066-8529-cfaa8415983b",
+        "sha256_hash": "ef591c1c45054b4f713aa3ecd0d98c147e8ddb287a23e39d833b374686f1cc61",
+        "content_type": "video/mp4",
+        "size": 691353,
+        "created_date": "2026-07-19T14:20:44.241Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e128c24a-679e-4884-8233-40b07ad22e60/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e128c24a-679e-4884-8233-40b07ad22e60/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857856734Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 691353,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R07.mp4",
+      "id": "a88bf50a-e95f-4f73-a87b-f7e30a53c4fa",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "87fedf45-b67f-4023-bba6-b6960fba7a1c",
+        "sha256_hash": "023092f319bf880b65e6311f6598dda174281f9eced92d24e12b1f466f6df96b",
+        "content_type": "video/mp4",
+        "size": 954965,
+        "created_date": "2026-07-19T14:20:44.371Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a88bf50a-e95f-4f73-a87b-f7e30a53c4fa/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a88bf50a-e95f-4f73-a87b-f7e30a53c4fa/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857862544Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 954965,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R08.mp4",
+      "id": "160db860-28f8-4379-ba21-3ab407b3eacc",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "ea80f4b6-d867-40f6-b328-cfde611985c7",
+        "sha256_hash": "8abd56308501bbe235e70427059deb685bf8845e245ad0a6bd5c242aaa6589dc",
+        "content_type": "video/mp4",
+        "size": 705899,
+        "created_date": "2026-07-19T14:20:44.303Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/160db860-28f8-4379-ba21-3ab407b3eacc/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/160db860-28f8-4379-ba21-3ab407b3eacc/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857868714Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 705899,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R09.mp4",
+      "id": "0ed2ae51-53c1-412a-8762-fea82e740bae",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "9953a4a8-0ed9-49c4-8d26-21fab0f49a86",
+        "sha256_hash": "ee93d59bc097570f208749b82347c8f15a17806342c74eca7ea1b6b594776aeb",
+        "content_type": "video/mp4",
+        "size": 615830,
+        "created_date": "2026-07-19T14:20:44.261Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0ed2ae51-53c1-412a-8762-fea82e740bae/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/0ed2ae51-53c1-412a-8762-fea82e740bae/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857874774Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 615830,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S01_R10.mp4",
+      "id": "84d81243-6cd1-4b3e-9c37-729e73c7bf31",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "40c44fc3-4ed6-4314-8f10-570a62e6c326",
+        "sha256_hash": "edf57d6cb30f230dfff102e05b10a8c68d573a46b04c165cdcb28183c3b8a5dd",
+        "content_type": "video/mp4",
+        "size": 760445,
+        "created_date": "2026-07-19T14:20:44.337Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/84d81243-6cd1-4b3e-9c37-729e73c7bf31/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/84d81243-6cd1-4b3e-9c37-729e73c7bf31/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857880574Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 760445,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S03_R11.mp4",
+      "id": "c5d3b453-4d0c-46fe-aa64-d97c6c0969d2",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "93eb13c0-6ffd-4eef-97ab-4b01b15f0f52",
+        "sha256_hash": "0b3c31c39a78162d1d4d208b821b56b9fb5bb9fceeeaaeb69da93cec6be4a9c4",
+        "content_type": "video/mp4",
+        "size": 749915,
+        "created_date": "2026-07-19T14:20:44.686Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c5d3b453-4d0c-46fe-aa64-d97c6c0969d2/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c5d3b453-4d0c-46fe-aa64-d97c6c0969d2/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857886795Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 749915,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S03_R12.mp4",
+      "id": "9fa56fe8-81b0-4104-bc20-d820cc92e951",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "4e2d891d-1be1-418f-928b-7485c75bbd43",
+        "sha256_hash": "1fe950a8d4b26de09139e51bbdf4bf172abec4e6effcc46e2b9f35ed3e49de84",
+        "content_type": "video/mp4",
+        "size": 440261,
+        "created_date": "2026-07-19T14:20:45.331Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9fa56fe8-81b0-4104-bc20-d820cc92e951/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9fa56fe8-81b0-4104-bc20-d820cc92e951/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857892675Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 440261,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S03_R13.mp4",
+      "id": "47a21ba5-975b-44be-96de-bf4ed1149174",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "f5f9a1ce-e45c-43fc-ae36-684e7d061f51",
+        "sha256_hash": "857677d8d287deac6d971ea646ae9c4926c493c0b899bf38a6e71b25b89af41b",
+        "content_type": "video/mp4",
+        "size": 769711,
+        "created_date": "2026-07-19T14:20:45.995Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/47a21ba5-975b-44be-96de-bf4ed1149174/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/47a21ba5-975b-44be-96de-bf4ed1149174/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857899345Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 769711,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S03_R14.mp4",
+      "id": "c025e657-7703-456c-8d84-3371c40d4f88",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "b07783e9-c552-4b05-a36c-7cc73c61e8e1",
+        "sha256_hash": "e5eb24612b77255b842709d8fc4a8d474aab3d306c8bec8cb699cb5fbcbec832",
+        "content_type": "video/mp4",
+        "size": 462927,
+        "created_date": "2026-07-19T14:20:46.016Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c025e657-7703-456c-8d84-3371c40d4f88/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c025e657-7703-456c-8d84-3371c40d4f88/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857905345Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 462927,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R01.mp4",
+      "id": "7a224203-ea9b-447f-9648-7d99cd618380",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "307de512-17ac-4c70-bb59-5eb1c240a7f1",
+        "sha256_hash": "1d501079a011ecbe1eeb88d6411271b30aecb8fbc35302ec9f54b7b6287279bf",
+        "content_type": "video/mp4",
+        "size": 700829,
+        "created_date": "2026-07-19T14:20:46.404Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7a224203-ea9b-447f-9648-7d99cd618380/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7a224203-ea9b-447f-9648-7d99cd618380/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857911315Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 700829,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R02.mp4",
+      "id": "80b3fd6d-0c76-4d5e-bcda-a31b6db0d04a",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "0e6a1f84-03db-4f26-a1e7-8d3746950b74",
+        "sha256_hash": "b73475e500718aee09ed00ed9817f031c705922978ed4afa236505afef17f945",
+        "content_type": "video/mp4",
+        "size": 720016,
+        "created_date": "2026-07-19T14:20:46.565Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/80b3fd6d-0c76-4d5e-bcda-a31b6db0d04a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/80b3fd6d-0c76-4d5e-bcda-a31b6db0d04a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857917305Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 720016,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R03.mp4",
+      "id": "54effa55-1ccd-481a-9361-b8bb43bb8e46",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "4b3e1687-6ed1-4500-a717-46a23d6334a0",
+        "sha256_hash": "a6a5f548b57648cd7f380fb7070d2ab9fc6c61d5d44495e489a1395ad6d53ad9",
+        "content_type": "video/mp4",
+        "size": 669256,
+        "created_date": "2026-07-19T14:20:46.586Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/54effa55-1ccd-481a-9361-b8bb43bb8e46/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/54effa55-1ccd-481a-9361-b8bb43bb8e46/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857923315Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 669256,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R04.mp4",
+      "id": "40c4e6e4-cc42-4b74-917f-5e981e81453f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "71e5cf88-e290-4ff3-8ae2-2ad16221b4b8",
+        "sha256_hash": "4386bb7038d14dbf4bc8027f871b493a910003c269477006c355e69a54181667",
+        "content_type": "video/mp4",
+        "size": 726363,
+        "created_date": "2026-07-19T14:20:46.606Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/40c4e6e4-cc42-4b74-917f-5e981e81453f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/40c4e6e4-cc42-4b74-917f-5e981e81453f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857929205Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 726363,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R05.mp4",
+      "id": "e11805ee-eb96-4d99-916d-2b82cc9eb851",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "6043c666-5a1a-4b8b-905a-034eabe919b0",
+        "sha256_hash": "9a36697fe0c57636a094b8df5d4435ab093500bc93cc4600ee7b963c14332a60",
+        "content_type": "video/mp4",
+        "size": 638568,
+        "created_date": "2026-07-19T14:20:46.627Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e11805ee-eb96-4d99-916d-2b82cc9eb851/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e11805ee-eb96-4d99-916d-2b82cc9eb851/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857935125Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 638568,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R06.mp4",
+      "id": "2c0a7758-6275-4deb-a0ad-9721c744748f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "1cd3af69-9524-424a-9ca1-ef4d510c965e",
+        "sha256_hash": "09bbc808c85c189e9e2c325202e88bbdfda37edd32711f5f16c643b19eccbc3b",
+        "content_type": "video/mp4",
+        "size": 730085,
+        "created_date": "2026-07-19T14:20:46.831Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2c0a7758-6275-4deb-a0ad-9721c744748f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2c0a7758-6275-4deb-a0ad-9721c744748f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857941325Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 730085,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R07.mp4",
+      "id": "9fb34028-e75f-417d-984d-61e2d7e5a933",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "a852c6ca-1aec-4ed9-a6bf-1a2c4d67b1f7",
+        "sha256_hash": "a6ad7e4d2c34f2c1003d9b6cdcf77dcc344dfc11b76d4f201da26bbbd8d03dac",
+        "content_type": "video/mp4",
+        "size": 588341,
+        "created_date": "2026-07-19T14:20:47.162Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9fb34028-e75f-417d-984d-61e2d7e5a933/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9fb34028-e75f-417d-984d-61e2d7e5a933/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857947395Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 588341,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R08.mp4",
+      "id": "56e8bbc2-1798-4d0d-ae85-26e1c4fb813b",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "04537f16-51c8-446b-926d-3c21e2b2d4cd",
+        "sha256_hash": "5793bf6c60f05efa9dec904a272f241c5cf5b348c87123bcb0df5f9bafec681c",
+        "content_type": "video/mp4",
+        "size": 660409,
+        "created_date": "2026-07-19T14:20:47.409Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/56e8bbc2-1798-4d0d-ae85-26e1c4fb813b/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/56e8bbc2-1798-4d0d-ae85-26e1c4fb813b/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857954556Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 660409,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R09.mp4",
+      "id": "520fc4e1-83db-44b3-9872-1e45a62d898b",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "806f2971-5c9b-4a91-9c84-f0e32edc09e4",
+        "sha256_hash": "0f502871dcae71bd45f95d87c85ca03140760d0da1114317d02449a11f3114d4",
+        "content_type": "video/mp4",
+        "size": 600597,
+        "created_date": "2026-07-19T14:20:47.433Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/520fc4e1-83db-44b3-9872-1e45a62d898b/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/520fc4e1-83db-44b3-9872-1e45a62d898b/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857960646Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 600597,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S04_R10.mp4",
+      "id": "9dcf7a15-34d5-4e2a-b92a-2fb189e65c09",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "036f6529-4494-404a-a943-c7a804ad411d",
+        "sha256_hash": "aa46ce2773be5394df2d3329e0c76ed26773aab3da22e41445d16e26c8da81ec",
+        "content_type": "video/mp4",
+        "size": 584155,
+        "created_date": "2026-07-19T14:20:48.015Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9dcf7a15-34d5-4e2a-b92a-2fb189e65c09/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9dcf7a15-34d5-4e2a-b92a-2fb189e65c09/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857966596Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 584155,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R15.mp4",
+      "id": "9dd02a8e-849a-461f-b6f4-97a071050245",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "6bb4cf8d-d59d-4645-ad3a-beb371de0f63",
+        "sha256_hash": "3d134d7269ba9b0f8c0bce67acb47786943ac42c6bd12c50cecf868a82510dea",
+        "content_type": "video/mp4",
+        "size": 577772,
+        "created_date": "2026-07-19T14:20:48.265Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9dd02a8e-849a-461f-b6f4-97a071050245/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9dd02a8e-849a-461f-b6f4-97a071050245/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857972376Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 577772,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R16.mp4",
+      "id": "8af3c9d2-e666-4fb1-bf01-c2f3c9e42fce",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "05766777-20a7-4ec0-ac7c-30694b7ef3d5",
+        "sha256_hash": "fc954eddeff0c1f207d44a37e16723919d50c336c3fef503b0edb0347417387a",
+        "content_type": "video/mp4",
+        "size": 571122,
+        "created_date": "2026-07-19T14:20:48.292Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8af3c9d2-e666-4fb1-bf01-c2f3c9e42fce/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8af3c9d2-e666-4fb1-bf01-c2f3c9e42fce/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857978346Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 571122,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R17.mp4",
+      "id": "c73b60f7-5d59-495c-ab5d-6bf13754b6a0",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "a25fcdb5-b5ab-4ee9-8690-315b75bb8be9",
+        "sha256_hash": "a9fbc5f180b9fa324dff90f26a388f2d7338dbd9f55d1bfef8b5f0fdc90759a9",
+        "content_type": "video/mp4",
+        "size": 513887,
+        "created_date": "2026-07-19T14:20:48.312Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c73b60f7-5d59-495c-ab5d-6bf13754b6a0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c73b60f7-5d59-495c-ab5d-6bf13754b6a0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857984416Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 513887,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R18.mp4",
+      "id": "4c7e8740-bd04-4a74-b577-e450a7a1d61f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "1af7dd30-b089-40f8-b012-e2ebe47728fe",
+        "sha256_hash": "844ec5a50589ff99dbbb0bd56fab6d8381324e597424f25bbef1614d8f9fc959",
+        "content_type": "video/mp4",
+        "size": 514841,
+        "created_date": "2026-07-19T14:20:48.482Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4c7e8740-bd04-4a74-b577-e450a7a1d61f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4c7e8740-bd04-4a74-b577-e450a7a1d61f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.857992696Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 514841,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R19.mp4",
+      "id": "cb247a32-5ed0-44b8-a1b4-845ca91ed44d",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "64ca25bf-0ad3-4012-8358-63a0081f3592",
+        "sha256_hash": "591a813d6aedf302963ddd07a1a7937994109e6f6b7454665df0bf30c06535a1",
+        "content_type": "video/mp4",
+        "size": 560032,
+        "created_date": "2026-07-19T14:20:48.51Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cb247a32-5ed0-44b8-a1b4-845ca91ed44d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/cb247a32-5ed0-44b8-a1b4-845ca91ed44d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858000966Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 560032,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R20.mp4",
+      "id": "d2894ab6-c3aa-45e4-9611-274203e0742f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "9785e586-cc21-45c7-a446-7d7e14eef0d8",
+        "sha256_hash": "08ffa24afec24a1c672123eeb119b8edbbad39213feaf6b9bfb48508fd2fd4c9",
+        "content_type": "video/mp4",
+        "size": 605641,
+        "created_date": "2026-07-19T14:20:48.827Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d2894ab6-c3aa-45e4-9611-274203e0742f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d2894ab6-c3aa-45e4-9611-274203e0742f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858008806Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 605641,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R21.mp4",
+      "id": "f3479039-f09d-4aed-b602-5633521df9fe",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "661e4c3a-d5b7-4b64-a0af-cfae23683079",
+        "sha256_hash": "752b3de6dc95810455307ea6ef8adfcdea51bfbc1dfc8ca408aed44d225e8e6d",
+        "content_type": "video/mp4",
+        "size": 509519,
+        "created_date": "2026-07-19T14:20:49.039Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f3479039-f09d-4aed-b602-5633521df9fe/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f3479039-f09d-4aed-b602-5633521df9fe/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858018277Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 509519,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R22.mp4",
+      "id": "07820d26-9ba4-4725-a0a1-d5bbf4cd1f2d",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "6467450c-7e05-4878-b1be-f877466ce916",
+        "sha256_hash": "f6cdd568fe90322cfc9b998eeb4fadc14c1f50d2471f73459f4fe9f04d50168f",
+        "content_type": "video/mp4",
+        "size": 488543,
+        "created_date": "2026-07-19T14:20:49.098Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/07820d26-9ba4-4725-a0a1-d5bbf4cd1f2d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/07820d26-9ba4-4725-a0a1-d5bbf4cd1f2d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858026787Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 488543,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R23.mp4",
+      "id": "88c6500f-2b45-4540-a099-ad17fe0c2e64",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "db212c89-960e-46e5-8af6-c98d78d8d99d",
+        "sha256_hash": "6d7fbf54fc9357c3eeceaa334a38aba2e28a6262c21cb4dddf2c7fc1ff1f56f6",
+        "content_type": "video/mp4",
+        "size": 540366,
+        "created_date": "2026-07-19T14:20:49.517Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/88c6500f-2b45-4540-a099-ad17fe0c2e64/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/88c6500f-2b45-4540-a099-ad17fe0c2e64/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858035757Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 540366,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S05_R24.mp4",
+      "id": "b3163649-b832-4d2a-8205-ad624696895f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "a0511c44-9991-4467-a60e-cdc73b12b632",
+        "sha256_hash": "7e5fc12bc1879eac401824db3afd5f2096cfa12bc248df1bbe4a2612a7acaf85",
+        "content_type": "video/mp4",
+        "size": 543265,
+        "created_date": "2026-07-19T14:20:50.046Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b3163649-b832-4d2a-8205-ad624696895f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b3163649-b832-4d2a-8205-ad624696895f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858043387Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 543265,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R25.mp4",
+      "id": "b6e24493-8c10-4ffe-9daf-49dff65f4a5a",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "af7ad35c-6762-41c9-91e6-93a6ba6a1cba",
+        "sha256_hash": "2626f3a5837acfcb83abc9a24e71d6c74634abb33b16ac01e4048cfd1696eccc",
+        "content_type": "video/mp4",
+        "size": 701859,
+        "created_date": "2026-07-19T14:20:50.585Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b6e24493-8c10-4ffe-9daf-49dff65f4a5a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b6e24493-8c10-4ffe-9daf-49dff65f4a5a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858051597Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 701859,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R26.mp4",
+      "id": "2ac0acc8-10a3-4d5f-9686-5d651f50bf4d",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "1320925c-63ea-4bab-8a92-7ffa102ff3f6",
+        "sha256_hash": "0b7dc1a2e5c11592413b64548d8a4455b878a52c1a2d2a522efc1da87fd1a4cf",
+        "content_type": "video/mp4",
+        "size": 672585,
+        "created_date": "2026-07-19T14:20:50.565Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2ac0acc8-10a3-4d5f-9686-5d651f50bf4d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2ac0acc8-10a3-4d5f-9686-5d651f50bf4d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858059477Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 672585,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R27.mp4",
+      "id": "30116d0b-f8c9-46e4-8bb6-57d8f0e52cd1",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "13c82e25-72df-4737-ac1c-29cf1f353814",
+        "sha256_hash": "404b08a91fbf33b66d7f28b07fafd41f851dab05512418b88a3f1c36db1a7bef",
+        "content_type": "video/mp4",
+        "size": 656738,
+        "created_date": "2026-07-19T14:20:50.541Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/30116d0b-f8c9-46e4-8bb6-57d8f0e52cd1/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/30116d0b-f8c9-46e4-8bb6-57d8f0e52cd1/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858067507Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 656738,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R28.mp4",
+      "id": "d0aee768-6221-4a95-8a24-41ecb5319537",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "361849ae-abd0-4c47-b7cf-5a3431670ed9",
+        "sha256_hash": "893276982ff51daeb24c7f29f7a3c2d5f7c44383d812a62d54e6d8ab924fd09b",
+        "content_type": "video/mp4",
+        "size": 667707,
+        "created_date": "2026-07-19T14:20:50.607Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d0aee768-6221-4a95-8a24-41ecb5319537/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d0aee768-6221-4a95-8a24-41ecb5319537/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858075628Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 667707,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R29.mp4",
+      "id": "5a62d7ff-30f5-4c6b-84e2-49521c3dd741",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "0dabad21-c3ad-4711-9cc9-2a2af84601a5",
+        "sha256_hash": "1a3d744cf9a218bd13fb57a5d5b29452087d9d015d0852fe00a55158783add63",
+        "content_type": "video/mp4",
+        "size": 705837,
+        "created_date": "2026-07-19T14:20:51.02Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/5a62d7ff-30f5-4c6b-84e2-49521c3dd741/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/5a62d7ff-30f5-4c6b-84e2-49521c3dd741/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858083928Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 705837,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R30.mp4",
+      "id": "f270bb15-30e4-4eb3-a9cf-b3c4fbbab1c1",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "d54e2356-2e56-4292-80f4-abb0dfcc52b9",
+        "sha256_hash": "67b900c9f3318c7386f767f654c209af828e9cf2c33dec352467b7272a33da7d",
+        "content_type": "video/mp4",
+        "size": 678069,
+        "created_date": "2026-07-19T14:20:51.362Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f270bb15-30e4-4eb3-a9cf-b3c4fbbab1c1/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f270bb15-30e4-4eb3-a9cf-b3c4fbbab1c1/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858094978Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 678069,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R31.mp4",
+      "id": "31aa9ddb-03e0-4415-a33d-d9929cd03c3f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "532c1dad-0446-4ea5-b7b0-327c225ca4c8",
+        "sha256_hash": "b6ec1ff9ad3a6680870e541092a8587c75a725b0a1db17d7774ffc9d5621359d",
+        "content_type": "video/mp4",
+        "size": 660337,
+        "created_date": "2026-07-19T14:20:51.484Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/31aa9ddb-03e0-4415-a33d-d9929cd03c3f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/31aa9ddb-03e0-4415-a33d-d9929cd03c3f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858103548Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 660337,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R32.mp4",
+      "id": "43b37885-87ce-4781-b1c9-7ccf1bf6baef",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "ab88efe1-4c6a-4231-baee-afdd6f40ff75",
+        "sha256_hash": "e26926692d50dab10415effaf086c1e7c0c59b0a6d6f0c120d3ac7e5fe74109a",
+        "content_type": "video/mp4",
+        "size": 699708,
+        "created_date": "2026-07-19T14:20:51.505Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/43b37885-87ce-4781-b1c9-7ccf1bf6baef/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/43b37885-87ce-4781-b1c9-7ccf1bf6baef/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858111818Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 699708,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R33.mp4",
+      "id": "3db1a419-3b3a-416c-8c92-ba2b43e4b40f",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "f837db21-8da5-4701-848d-8e2be6f3f63a",
+        "sha256_hash": "4eb0171af983247e5728dfebe99460e4356f61d9bc6a3831d042d3046353166f",
+        "content_type": "video/mp4",
+        "size": 712712,
+        "created_date": "2026-07-19T14:20:51.571Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3db1a419-3b3a-416c-8c92-ba2b43e4b40f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3db1a419-3b3a-416c-8c92-ba2b43e4b40f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858119848Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 712712,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S06_R34.mp4",
+      "id": "3647925c-ceef-43a3-bd32-575fe3edc370",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "310da713-82db-4ad2-8ed6-4b6b31ed628d",
+        "sha256_hash": "3e71c9cd1f86b18325e441c1f25024c74e7776d32c9555f68b2c2f14f5c21348",
+        "content_type": "video/mp4",
+        "size": 675574,
+        "created_date": "2026-07-19T14:20:51.876Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3647925c-ceef-43a3-bd32-575fe3edc370/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3647925c-ceef-43a3-bd32-575fe3edc370/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858128388Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 675574,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R11.mp4",
+      "id": "d879e8c0-5960-4659-afd2-b22e08211ef8",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "001e7f8a-a2ea-49a4-be64-bbb1835af572",
+        "sha256_hash": "47147c6759406c92fc0225472b153cfc288ec62bfc0965298a98508b69740f85",
+        "content_type": "video/mp4",
+        "size": 867288,
+        "created_date": "2026-07-19T14:20:54.422Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d879e8c0-5960-4659-afd2-b22e08211ef8/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d879e8c0-5960-4659-afd2-b22e08211ef8/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858136589Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 867288,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R12.mp4",
+      "id": "e85f531d-a905-4dcb-b990-433255886ef0",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "1513fa4b-8f25-469f-be2e-693a25b84191",
+        "sha256_hash": "26c69c1ea8fb63a6184c18764258ef51bf3a520bd8baadb8a9ac11c9cc9da354",
+        "content_type": "video/mp4",
+        "size": 730868,
+        "created_date": "2026-07-19T14:20:54.102Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e85f531d-a905-4dcb-b990-433255886ef0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e85f531d-a905-4dcb-b990-433255886ef0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858144819Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 730868,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R13.mp4",
+      "id": "abd7fef1-d278-485e-9ddf-e0b7477950f5",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "3aaae163-805a-4fd6-9d98-7bb7347fbbbb",
+        "sha256_hash": "ec272308882d16254f92afe89bc1db28bb3ec188ede1220cafe37b9f3bf785c2",
+        "content_type": "video/mp4",
+        "size": 909511,
+        "created_date": "2026-07-19T14:20:54.488Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/abd7fef1-d278-485e-9ddf-e0b7477950f5/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/abd7fef1-d278-485e-9ddf-e0b7477950f5/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858152889Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 909511,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R14.mp4",
+      "id": "226dd57e-669e-4e7e-822c-6d357bb4b614",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "4f3690b8-d5c9-4f7d-9edf-f7e6a3d186af",
+        "sha256_hash": "c0904b41f0db608ecb0ccf376d07944fd2461c17b4f5954b784f859b4ddfe8a1",
+        "content_type": "video/mp4",
+        "size": 979958,
+        "created_date": "2026-07-19T14:20:54.632Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/226dd57e-669e-4e7e-822c-6d357bb4b614/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/226dd57e-669e-4e7e-822c-6d357bb4b614/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85820105Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 979958,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R15.mp4",
+      "id": "d4896c85-ae5b-40fe-8a8c-7a9ee451daa4",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "17eec2d3-4484-4608-bd31-39bcee32ab07",
+        "sha256_hash": "e19f04d2ab80a5f89f928c8749da17276f89382a6e4ef0c0ea1a15365ae120e5",
+        "content_type": "video/mp4",
+        "size": 829103,
+        "created_date": "2026-07-19T14:20:54.398Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d4896c85-ae5b-40fe-8a8c-7a9ee451daa4/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/d4896c85-ae5b-40fe-8a8c-7a9ee451daa4/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85821454Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 829103,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R16.mp4",
+      "id": "3587a338-1ea0-4e89-8ce5-578f24c95566",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "146f8374-8e4c-434d-b405-cc5fa13a709f",
+        "sha256_hash": "a86d8495787860d55bec789dbb03302486f607b741d54b954a99fd3258b8913e",
+        "content_type": "video/mp4",
+        "size": 872376,
+        "created_date": "2026-07-19T14:20:54.899Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3587a338-1ea0-4e89-8ce5-578f24c95566/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3587a338-1ea0-4e89-8ce5-578f24c95566/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85822301Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 872376,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R17.mp4",
+      "id": "c97f6fe9-ccef-4cba-a859-e8cd8d1974fa",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "f2f3bc34-0f36-406c-9dcf-aeefb06ba745",
+        "sha256_hash": "00e464101df17788d120c0faffcbd436a928b47e619727e561e30218bf234c45",
+        "content_type": "video/mp4",
+        "size": 924739,
+        "created_date": "2026-07-19T14:20:54.941Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c97f6fe9-ccef-4cba-a859-e8cd8d1974fa/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c97f6fe9-ccef-4cba-a859-e8cd8d1974fa/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85823203Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 924739,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R18.mp4",
+      "id": "18a330e8-1693-4fbc-8e66-3a35d6f738bd",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "543d739b-1147-4b70-a4b8-d16a68697fac",
+        "sha256_hash": "79cb344a2c5ec30b0016add2200ca6236991bca1080695921830c7e04cdd1ac6",
+        "content_type": "video/mp4",
+        "size": 855399,
+        "created_date": "2026-07-19T14:20:54.921Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/18a330e8-1693-4fbc-8e66-3a35d6f738bd/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/18a330e8-1693-4fbc-8e66-3a35d6f738bd/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.8582411Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 855399,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R19.mp4",
+      "id": "b4bebc2a-eee9-4d6a-8b7c-af4cbfc28fa5",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "29399ee0-296e-470d-af03-72ebe9eb1696",
+        "sha256_hash": "89a4dd4f19da305147dc826e8e763bdd8dc1f91f774e2f6373c73a4f5c47a06a",
+        "content_type": "video/mp4",
+        "size": 903985,
+        "created_date": "2026-07-19T14:20:54.962Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b4bebc2a-eee9-4d6a-8b7c-af4cbfc28fa5/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b4bebc2a-eee9-4d6a-8b7c-af4cbfc28fa5/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85824923Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 903985,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "LLK_S07_R20.mp4",
+      "id": "4f214d58-7265-42aa-92f5-828e9915025a",
+      "folder_id": "7ebde363-26ae-42b4-a804-7c4245c29490",
+      "content_details": {
+        "id": "fc33626d-e8a4-41d6-894e-be97d8509822",
+        "sha256_hash": "fea01b7987319935d970159a5a31ef61ba6c6140ea68377bac2f693127fd3821",
+        "content_type": "video/mp4",
+        "size": 947717,
+        "created_date": "2026-07-19T14:20:54.98Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4f214d58-7265-42aa-92f5-828e9915025a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4f214d58-7265-42aa-92f5-828e9915025a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.85825851Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 947717,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R01.mp4",
+      "id": "b2e7d36d-a715-41bb-99c4-fd7cd516a93d",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "97a2ad2d-e573-499c-b66c-187e3f035285",
+        "sha256_hash": "6828b5542b936345297ed84db8fe9178d0f3a048a04f0833d040ac4e0ac301c1",
+        "content_type": "video/mp4",
+        "size": 674262,
+        "created_date": "2026-07-19T14:22:14.23Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b2e7d36d-a715-41bb-99c4-fd7cd516a93d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b2e7d36d-a715-41bb-99c4-fd7cd516a93d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858268621Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 674262,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R02.mp4",
+      "id": "54990b28-711f-4e4e-bd73-2dd0523917a4",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "f9edd5e4-2da7-427f-bca5-9e16380e30fa",
+        "sha256_hash": "34dfd2cd904f696e431e0105e20d3247143b89484ba5fd79f60bbb02bdd88607",
+        "content_type": "video/mp4",
+        "size": 591482,
+        "created_date": "2026-07-19T14:22:14.186Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/54990b28-711f-4e4e-bd73-2dd0523917a4/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/54990b28-711f-4e4e-bd73-2dd0523917a4/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858276841Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 591482,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R03.mp4",
+      "id": "9eef009c-229d-45ea-95c7-35940ade5c12",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "b7984d59-8655-4845-9eee-3216cabe2cc7",
+        "sha256_hash": "072185dad448e0ba3b066b463ef571f2fc1407ccba4dfa64b8649478a31dce8a",
+        "content_type": "video/mp4",
+        "size": 824877,
+        "created_date": "2026-07-19T14:22:14.433Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9eef009c-229d-45ea-95c7-35940ade5c12/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/9eef009c-229d-45ea-95c7-35940ade5c12/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858285031Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 824877,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R04.mp4",
+      "id": "ba4fdaca-56f1-4992-80dc-f05fbd21abcb",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "476f3bf7-01c2-49a3-824c-a6085e19f829",
+        "sha256_hash": "bc8241d923e6e082b202bfb38b40d2b447b87e0fc70433d33b1786165ed9b0f1",
+        "content_type": "video/mp4",
+        "size": 852916,
+        "created_date": "2026-07-19T14:22:14.379Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ba4fdaca-56f1-4992-80dc-f05fbd21abcb/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ba4fdaca-56f1-4992-80dc-f05fbd21abcb/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858295271Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 852916,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R05.mp4",
+      "id": "a348417b-37f7-4d22-8118-f7f52b695a70",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "b52631cf-3aac-4e70-a0ae-a2b975a007df",
+        "sha256_hash": "fc6d0949dda597ab80f9b64f5e00e4038898744a1526fe5b23b1969e83da5ade",
+        "content_type": "video/mp4",
+        "size": 833847,
+        "created_date": "2026-07-19T14:22:14.396Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a348417b-37f7-4d22-8118-f7f52b695a70/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a348417b-37f7-4d22-8118-f7f52b695a70/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858301561Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 833847,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R06.mp4",
+      "id": "37c449e7-b786-43e7-b871-c99e608b853a",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "12c5e2f9-eb6f-478f-911b-191f47502212",
+        "sha256_hash": "e2180a562ab86dde91e5afe219cbc529339ca65dc0a7fa7d176ae925611c6f35",
+        "content_type": "video/mp4",
+        "size": 869353,
+        "created_date": "2026-07-19T14:22:14.415Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/37c449e7-b786-43e7-b871-c99e608b853a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/37c449e7-b786-43e7-b871-c99e608b853a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858307451Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 869353,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R07.mp4",
+      "id": "6f492ae6-e339-4195-93d4-b9b969694449",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "ebe78428-865e-462c-9ee7-9a0fb68c3841",
+        "sha256_hash": "d08e803888a6555c01a3afa94864ba995bcabb4141cbabf9b34c8d9f0f95a974",
+        "content_type": "video/mp4",
+        "size": 667038,
+        "created_date": "2026-07-19T14:22:14.209Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6f492ae6-e339-4195-93d4-b9b969694449/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6f492ae6-e339-4195-93d4-b9b969694449/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858313461Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 667038,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R08.mp4",
+      "id": "c1e4577e-85c4-4e50-8f06-09bfc7200ece",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "35681eb5-88cd-4a5e-9503-dea0558a405b",
+        "sha256_hash": "271d05b8a8ae289ce54053daf6599b55fb5ecf2b6df042e8406526bcb82d7aad",
+        "content_type": "video/mp4",
+        "size": 554812,
+        "created_date": "2026-07-19T14:22:14.139Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c1e4577e-85c4-4e50-8f06-09bfc7200ece/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c1e4577e-85c4-4e50-8f06-09bfc7200ece/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858319641Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 554812,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R09.mp4",
+      "id": "27aeddc9-271c-42bc-bbe8-251a6aac81f1",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "6853bdac-5998-4d0b-b542-050c2e440693",
+        "sha256_hash": "a91aef2f08973b8274e9843382dd8d090850dc105b6a5151859eab1c8fbf6784",
+        "content_type": "video/mp4",
+        "size": 605077,
+        "created_date": "2026-07-19T14:22:14.167Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/27aeddc9-271c-42bc-bbe8-251a6aac81f1/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/27aeddc9-271c-42bc-bbe8-251a6aac81f1/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858333522Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 605077,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S01_R10.mp4",
+      "id": "59b1ea62-ba32-4ada-9ab0-4a73c6c79e4f",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "025fca79-0ce9-4d24-8ce7-1b0f761500ea",
+        "sha256_hash": "8623f548646a12cc3b1448ff3ecd192f3bfa294babb78748225dd21d10c7203a",
+        "content_type": "video/mp4",
+        "size": 829870,
+        "created_date": "2026-07-19T14:22:14.359Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/59b1ea62-ba32-4ada-9ab0-4a73c6c79e4f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/59b1ea62-ba32-4ada-9ab0-4a73c6c79e4f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858340122Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 829870,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S03_R11.mp4",
+      "id": "e26ed909-b649-4a24-82c4-0a77c1e7ac71",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "cea360f5-502d-402e-afcf-b22b60426c69",
+        "sha256_hash": "06e9aef46c600d81d356ed9835a27cc5fe80c0991fb14195349dcaa791bd4a6c",
+        "content_type": "video/mp4",
+        "size": 527123,
+        "created_date": "2026-07-19T14:22:16.254Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e26ed909-b649-4a24-82c4-0a77c1e7ac71/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e26ed909-b649-4a24-82c4-0a77c1e7ac71/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858346162Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 527123,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S03_R12.mp4",
+      "id": "f3dd70c2-9586-4f7d-a6ef-0423224449f7",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "91081ce9-ea10-4980-9d75-eacc3b6e9dcf",
+        "sha256_hash": "04196317d47f4fd20986541e7f65ab0169b2b45c0414032132cc5ec2b7cb5daa",
+        "content_type": "video/mp4",
+        "size": 666497,
+        "created_date": "2026-07-19T14:22:16.947Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f3dd70c2-9586-4f7d-a6ef-0423224449f7/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f3dd70c2-9586-4f7d-a6ef-0423224449f7/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858352562Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 666497,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S03_R13.mp4",
+      "id": "ceafdb4a-7bd8-44eb-bd36-4cdd6bfa63d6",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "1f3c7fd6-556a-4419-9085-06b89e7f8e7c",
+        "sha256_hash": "b2f20a3cb166552c77abb4b487dec2435221de2071d294396525f42abbcf10b0",
+        "content_type": "video/mp4",
+        "size": 571476,
+        "created_date": "2026-07-19T14:22:17.169Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ceafdb4a-7bd8-44eb-bd36-4cdd6bfa63d6/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ceafdb4a-7bd8-44eb-bd36-4cdd6bfa63d6/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858358532Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 571476,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S03_R14.mp4",
+      "id": "b6003611-6c00-441a-82d8-21cbb01fa4c7",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "e9dda463-3f57-47be-bb3f-db6e7db9c295",
+        "sha256_hash": "21db30ca2877ef106cbe20b9d6a3db757238940c1eecdfdf809228bcb5ad9dd2",
+        "content_type": "video/mp4",
+        "size": 682236,
+        "created_date": "2026-07-19T14:22:18.014Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b6003611-6c00-441a-82d8-21cbb01fa4c7/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b6003611-6c00-441a-82d8-21cbb01fa4c7/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858364662Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 682236,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R01.mp4",
+      "id": "a4b8e78b-222b-4fd6-bc9b-37ab1d019f91",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "ec7e371f-7a03-401d-90d3-c02da48bb936",
+        "sha256_hash": "75549d20af2db7ef4ee56df41c8c33a27734516fc8dfd6c76cfdfd521653a936",
+        "content_type": "video/mp4",
+        "size": 995413,
+        "created_date": "2026-07-19T14:22:18.685Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a4b8e78b-222b-4fd6-bc9b-37ab1d019f91/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a4b8e78b-222b-4fd6-bc9b-37ab1d019f91/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858370742Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 995413,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R02.mp4",
+      "id": "64c6db30-c5fb-4cb7-aae6-835e83db6232",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "f66867fc-452d-4aa9-9954-af3bb5ff68a9",
+        "sha256_hash": "d065e69b0e354db62b660f255fd6b8af3afc8ca4dd5b24ebcbd0eed7afc50ec5",
+        "content_type": "video/mp4",
+        "size": 847255,
+        "created_date": "2026-07-19T14:22:18.659Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/64c6db30-c5fb-4cb7-aae6-835e83db6232/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/64c6db30-c5fb-4cb7-aae6-835e83db6232/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858377002Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 847255,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R03.mp4",
+      "id": "ac4582db-35f7-45b1-b238-e7b6e3ac8924",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "c6da3761-8a23-44e1-8f37-21c9dda9557f",
+        "sha256_hash": "a62bd6734ab21299e156008b5b1753ae821ddcb4f5d927c28fa02af655ab7531",
+        "content_type": "video/mp4",
+        "size": 912762,
+        "created_date": "2026-07-19T14:22:18.769Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ac4582db-35f7-45b1-b238-e7b6e3ac8924/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/ac4582db-35f7-45b1-b238-e7b6e3ac8924/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858382862Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 912762,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R04.mp4",
+      "id": "1294ed8f-c098-4baf-8bbe-9ccd52f43d0d",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "6b1d8afe-7b28-4893-9c14-8f5681f7c263",
+        "sha256_hash": "355d94b1f5b84f26f8dfbda473641bce59bbb51f4d62ebda5e1f2cb90aeaaba0",
+        "content_type": "video/mp4",
+        "size": 630072,
+        "created_date": "2026-07-19T14:22:18.638Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/1294ed8f-c098-4baf-8bbe-9ccd52f43d0d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/1294ed8f-c098-4baf-8bbe-9ccd52f43d0d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858390133Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 630072,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R05.mp4",
+      "id": "6f678d2b-007b-489f-878d-7eb9067de217",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "ec92bf9a-50cb-4cbe-9100-e2a71810848c",
+        "sha256_hash": "126a113ff0b03bc9e98eb25cabc07628047d636f953985015036b998f8b219bd",
+        "content_type": "video/mp4",
+        "size": 771760,
+        "created_date": "2026-07-19T14:22:18.615Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6f678d2b-007b-489f-878d-7eb9067de217/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6f678d2b-007b-489f-878d-7eb9067de217/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858396093Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 771760,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R06.mp4",
+      "id": "3184ce4d-06b7-44cb-9765-71ae1c1ed6ad",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "df6b4398-60ec-418c-a84f-6a8d36fdf7c0",
+        "sha256_hash": "2d097bf09fa0b874fa270156f76695e2dfb831b88d53c5e9dae348f6fa949536",
+        "content_type": "video/mp4",
+        "size": 774392,
+        "created_date": "2026-07-19T14:22:18.788Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3184ce4d-06b7-44cb-9765-71ae1c1ed6ad/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/3184ce4d-06b7-44cb-9765-71ae1c1ed6ad/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858402183Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 774392,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R07.mp4",
+      "id": "b68e20d6-0c58-4278-a2a0-43bf70d0cbd8",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "c841fc86-21b8-4587-ab27-80ca3ce72cc1",
+        "sha256_hash": "058bb3af08e1764daab61d321c034e610cdab2b6feeff05e621aeea101165dea",
+        "content_type": "video/mp4",
+        "size": 856617,
+        "created_date": "2026-07-19T14:22:18.944Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b68e20d6-0c58-4278-a2a0-43bf70d0cbd8/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b68e20d6-0c58-4278-a2a0-43bf70d0cbd8/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858408293Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 856617,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R08.mp4",
+      "id": "15c4a2b7-e006-4e0d-b557-6878c688db70",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "d660a1f6-9af8-42a0-be16-2ddb513c8c86",
+        "sha256_hash": "eac7cff303d0ee4300157617ddb6c28ce9e317121a06a613151978a5b6b5bc49",
+        "content_type": "video/mp4",
+        "size": 860489,
+        "created_date": "2026-07-19T14:22:19.482Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/15c4a2b7-e006-4e0d-b557-6878c688db70/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/15c4a2b7-e006-4e0d-b557-6878c688db70/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858414373Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 860489,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R09.mp4",
+      "id": "2082d09b-4ab9-4977-a6c1-5ae707286669",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "ce33d47d-2d61-4ae0-8733-a5053c0e2f4c",
+        "sha256_hash": "88c0eaea90ab65d62c817695ec4f8e818b1a7bb4b64710f0b6c7fcf57ed0bab3",
+        "content_type": "video/mp4",
+        "size": 882202,
+        "created_date": "2026-07-19T14:22:19.503Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2082d09b-4ab9-4977-a6c1-5ae707286669/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2082d09b-4ab9-4977-a6c1-5ae707286669/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858420503Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 882202,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S04_R10.mp4",
+      "id": "70588254-d0b0-48ec-b680-bfc55ac044a9",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "0c8a39aa-c653-40f5-b011-350b524c7341",
+        "sha256_hash": "2625f1acfcb8105cd074b38e87569bb3e35a526d514f465fd9fa2d014d845467",
+        "content_type": "video/mp4",
+        "size": 914302,
+        "created_date": "2026-07-19T14:22:19.853Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/70588254-d0b0-48ec-b680-bfc55ac044a9/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/70588254-d0b0-48ec-b680-bfc55ac044a9/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858426533Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 914302,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R15.mp4",
+      "id": "7ccc3159-3974-48f0-8851-ea6ffad4d2b0",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "011b5114-84c1-4d88-a43d-2c4727abdba5",
+        "sha256_hash": "baebf494ff56eeef0d20b3e766016bc146a2ebad91c3c08bb6b77613eaf362a5",
+        "content_type": "video/mp4",
+        "size": 641105,
+        "created_date": "2026-07-19T14:22:20.125Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7ccc3159-3974-48f0-8851-ea6ffad4d2b0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7ccc3159-3974-48f0-8851-ea6ffad4d2b0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858432503Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 641105,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R16.mp4",
+      "id": "bfa544c0-a03d-49d3-881b-93d84d7a6cc1",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "e80e3824-7ff1-4f17-a254-6b528dc7100c",
+        "sha256_hash": "d143d43a1404d1228f08024bc62c3cb8c6795716e4309d7aef9c47285fd78732",
+        "content_type": "video/mp4",
+        "size": 563640,
+        "created_date": "2026-07-19T14:22:20.286Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/bfa544c0-a03d-49d3-881b-93d84d7a6cc1/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/bfa544c0-a03d-49d3-881b-93d84d7a6cc1/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858438463Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 563640,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R17.mp4",
+      "id": "fe8c098c-034d-4a1a-a9a0-daf85ebe7511",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "9023303e-f987-4e38-9810-224ea830e31b",
+        "sha256_hash": "39b5abf2d4cd078653882a80e31f4b3fb01f625497d4e63f07954f3b945f5840",
+        "content_type": "video/mp4",
+        "size": 614275,
+        "created_date": "2026-07-19T14:22:20.443Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fe8c098c-034d-4a1a-a9a0-daf85ebe7511/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fe8c098c-034d-4a1a-a9a0-daf85ebe7511/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858445184Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 614275,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R18.mp4",
+      "id": "b65a2e2f-73eb-4626-9ff0-1554874c884a",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "b9e53a46-c6bb-4458-a6e3-a29203eb4436",
+        "sha256_hash": "ac1b09b272452edb1f8cc6b66c33d6cb9354781f68d15b8b8ace910024a34950",
+        "content_type": "video/mp4",
+        "size": 572139,
+        "created_date": "2026-07-19T14:22:21.005Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b65a2e2f-73eb-4626-9ff0-1554874c884a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/b65a2e2f-73eb-4626-9ff0-1554874c884a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858451234Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 572139,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R19.mp4",
+      "id": "fac138a2-9ada-401b-878d-7159fbd5e40f",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "629e6a46-61ba-40fc-8d06-1e24c646f4c5",
+        "sha256_hash": "92d2cb9eee5ae9b4b6b1f3992df57646b04a46fdfd0f9b8947f9201ba8206519",
+        "content_type": "video/mp4",
+        "size": 518526,
+        "created_date": "2026-07-19T14:22:21.027Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fac138a2-9ada-401b-878d-7159fbd5e40f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fac138a2-9ada-401b-878d-7159fbd5e40f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858457344Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 518526,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R20.mp4",
+      "id": "f481a1de-22fe-4f20-940c-29a23f9255ad",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "68fd98b6-cd44-4486-af09-e559bbe26a49",
+        "sha256_hash": "70a8fb4381db788ee54bbb84dde040140ad0185d722b2c1521f3c6a48b5d08cd",
+        "content_type": "video/mp4",
+        "size": 634668,
+        "created_date": "2026-07-19T14:22:21.179Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f481a1de-22fe-4f20-940c-29a23f9255ad/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f481a1de-22fe-4f20-940c-29a23f9255ad/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858463394Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 634668,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R21.mp4",
+      "id": "e9c16acd-da64-4300-8683-06f002696923",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "1182366a-062a-4a4a-b457-c10fa0adcd44",
+        "sha256_hash": "af2d759ec7b77cab9fa416bf2d8c38e28eb7cc677e166a1205acca64778f331f",
+        "content_type": "video/mp4",
+        "size": 534285,
+        "created_date": "2026-07-19T14:22:21.103Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e9c16acd-da64-4300-8683-06f002696923/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e9c16acd-da64-4300-8683-06f002696923/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858469434Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 534285,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R22.mp4",
+      "id": "645ec8b5-2239-4710-af72-bcf85143ae63",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "1cf874db-b8e2-4567-afac-54777835faed",
+        "sha256_hash": "1c3741983ab5d9b779a3061442d5f108c6e49ef5e73c7daa76a6a38b90799558",
+        "content_type": "video/mp4",
+        "size": 590949,
+        "created_date": "2026-07-19T14:22:21.615Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/645ec8b5-2239-4710-af72-bcf85143ae63/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/645ec8b5-2239-4710-af72-bcf85143ae63/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858475404Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 590949,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R23.mp4",
+      "id": "2d74ec41-cac0-487e-8af0-86c7722d3d09",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "a3079337-6842-4c7b-b689-2b47e8eac03e",
+        "sha256_hash": "76b025ffe2a511683a5310a0671b08d086c9246a46f04cad8e7795483bd7e23d",
+        "content_type": "video/mp4",
+        "size": 572663,
+        "created_date": "2026-07-19T14:22:21.506Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2d74ec41-cac0-487e-8af0-86c7722d3d09/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/2d74ec41-cac0-487e-8af0-86c7722d3d09/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858481584Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 572663,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S05_R24.mp4",
+      "id": "11368e6a-3b5e-4db6-9990-a21124a24d1d",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "2fec1fd5-5cdb-49f5-9f72-47695e8500e7",
+        "sha256_hash": "4187848f6150c3a39577fffd80642095f4c0dc0048019f8c51d224999f22ee50",
+        "content_type": "video/mp4",
+        "size": 603321,
+        "created_date": "2026-07-19T14:22:23.486Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/11368e6a-3b5e-4db6-9990-a21124a24d1d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/11368e6a-3b5e-4db6-9990-a21124a24d1d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858487424Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 603321,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R25.mp4",
+      "id": "1b50ed99-7d4a-40da-b76b-fed656dfcf1a",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "2c4f6d5c-3505-4b57-922e-2686a10ad28d",
+        "sha256_hash": "9e362d3b817603bfc61ff48be0eec11724e2c7787c42a199bb772312d707a3b1",
+        "content_type": "video/mp4",
+        "size": 715431,
+        "created_date": "2026-07-19T14:22:23.995Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/1b50ed99-7d4a-40da-b76b-fed656dfcf1a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/1b50ed99-7d4a-40da-b76b-fed656dfcf1a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858493754Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 715431,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R26.mp4",
+      "id": "c9b1303b-b32c-4233-b029-082911cb762c",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "b4550de7-ffcd-403e-bcb6-62eb10f761a6",
+        "sha256_hash": "2f217b22fd3bdb6910cd4b7fc2f63a0205cbf875c615f4bca4f1735b309d9c96",
+        "content_type": "video/mp4",
+        "size": 708504,
+        "created_date": "2026-07-19T14:22:24.402Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c9b1303b-b32c-4233-b029-082911cb762c/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c9b1303b-b32c-4233-b029-082911cb762c/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858503534Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 708504,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R27.mp4",
+      "id": "34c17458-319e-4f41-97cd-d50d81bded1a",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "59e5135d-f79a-48b7-8287-e80202851be2",
+        "sha256_hash": "b132053a465613c6107c97f5b8516b1819e2cb349a37e629b58d2ceb22137e83",
+        "content_type": "video/mp4",
+        "size": 707897,
+        "created_date": "2026-07-19T14:22:24.439Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/34c17458-319e-4f41-97cd-d50d81bded1a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/34c17458-319e-4f41-97cd-d50d81bded1a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858511815Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 707897,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R28.mp4",
+      "id": "e16387a6-b16e-495b-906f-66ae22fa2870",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "6c6ac8f5-7c23-4bc3-a441-74f8373b1866",
+        "sha256_hash": "a004f518bcb1ce0a4976100330fa5bdc006d80c22b472dca71be1cf775e5c72d",
+        "content_type": "video/mp4",
+        "size": 749414,
+        "created_date": "2026-07-19T14:22:24.515Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e16387a6-b16e-495b-906f-66ae22fa2870/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e16387a6-b16e-495b-906f-66ae22fa2870/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858520155Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 749414,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R29.mp4",
+      "id": "7870275d-334b-43b3-915e-695a31656f2f",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "1d64ae47-d6ee-4e03-942f-656798fd42e2",
+        "sha256_hash": "dc8aad6d7f613776366eeba2940b426022dda367d96105ea39a6f79b67e0d845",
+        "content_type": "video/mp4",
+        "size": 730753,
+        "created_date": "2026-07-19T14:22:24.494Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7870275d-334b-43b3-915e-695a31656f2f/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7870275d-334b-43b3-915e-695a31656f2f/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858528475Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 730753,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R30.mp4",
+      "id": "909e307b-1254-4a20-9d2d-dc48eba6cfd3",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "930dd296-8074-4bc5-be09-6ede08e48dc6",
+        "sha256_hash": "39aeec7761a9f364586adac019aea5baaecaca9dbdb50115af33901867f0a101",
+        "content_type": "video/mp4",
+        "size": 717782,
+        "created_date": "2026-07-19T14:22:24.765Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/909e307b-1254-4a20-9d2d-dc48eba6cfd3/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/909e307b-1254-4a20-9d2d-dc48eba6cfd3/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858539795Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 717782,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R31.mp4",
+      "id": "fcf60823-805a-4ccb-8951-317b1bd8df8d",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "236fb39a-f6e8-4b00-bf8c-66a05e7b6f14",
+        "sha256_hash": "7d00449981c6ce716b8238f979b2456fdcead6f7175f617a6840f7f950243f2f",
+        "content_type": "video/mp4",
+        "size": 690951,
+        "created_date": "2026-07-19T14:22:24.747Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fcf60823-805a-4ccb-8951-317b1bd8df8d/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/fcf60823-805a-4ccb-8951-317b1bd8df8d/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858547795Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 690951,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R32.mp4",
+      "id": "7e64edcc-47ef-4cbd-92b2-6bd860155766",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "349fa60d-c7b4-4d87-8c06-aaf59f4af926",
+        "sha256_hash": "6ab81a3a401fcc4748242af5404d47ed008596278c6728f27f0325d321e4c265",
+        "content_type": "video/mp4",
+        "size": 753403,
+        "created_date": "2026-07-19T14:22:24.801Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7e64edcc-47ef-4cbd-92b2-6bd860155766/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/7e64edcc-47ef-4cbd-92b2-6bd860155766/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858556585Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 753403,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R33.mp4",
+      "id": "92316438-a589-4c80-aecd-9c40211aa07b",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "3bfe73a0-3453-4ec2-b21d-d21329230b73",
+        "sha256_hash": "f45213938622a79f4c8d3abfa33a3a75f5410db678ff45798011a7573af8da1e",
+        "content_type": "video/mp4",
+        "size": 761402,
+        "created_date": "2026-07-19T14:22:24.785Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/92316438-a589-4c80-aecd-9c40211aa07b/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/92316438-a589-4c80-aecd-9c40211aa07b/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858565335Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 761402,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S06_R34.mp4",
+      "id": "8ac009e3-9874-4818-b9c4-df59881bbf03",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "199a124a-9104-45a9-82d6-02777f0be8f2",
+        "sha256_hash": "9a7938cb9d8cb4b0873a0cd22429cae7bfe50455d77139fa4058b099f5417cb6",
+        "content_type": "video/mp4",
+        "size": 718990,
+        "created_date": "2026-07-19T14:22:25.018Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8ac009e3-9874-4818-b9c4-df59881bbf03/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/8ac009e3-9874-4818-b9c4-df59881bbf03/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858573916Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 718990,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R11.mp4",
+      "id": "088228d3-8012-4fe0-94e2-5cf8ebe4b453",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "ec524f46-bb9b-4f7b-b50d-b8690e2c810c",
+        "sha256_hash": "91fee4a7cc09e13390c738552ee5196262a12292eec182ba05952d6d4302c16b",
+        "content_type": "video/mp4",
+        "size": 708051,
+        "created_date": "2026-07-19T14:22:25.317Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/088228d3-8012-4fe0-94e2-5cf8ebe4b453/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/088228d3-8012-4fe0-94e2-5cf8ebe4b453/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858611236Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 708051,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R12.mp4",
+      "id": "a2f36897-7572-4125-a5e2-45a07e30f0bd",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "078bc537-397f-4782-9b03-624dbfa36d43",
+        "sha256_hash": "e77e69f8adf3bd11ff2cd5ac129b3bdbbf1f5a3dd5498206ee3c832c0eeb55c4",
+        "content_type": "video/mp4",
+        "size": 707944,
+        "created_date": "2026-07-19T14:22:25.603Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a2f36897-7572-4125-a5e2-45a07e30f0bd/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/a2f36897-7572-4125-a5e2-45a07e30f0bd/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858621156Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 707944,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R13.mp4",
+      "id": "82d5c959-ce73-4d05-ab22-c3cc95fb8915",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "abdd415a-fa3d-4ee6-b608-cb35723c5e24",
+        "sha256_hash": "7155f3ba3a922b78973fcb1b5113fb95cb8b17588c9b39a7e81eff2ef334f960",
+        "content_type": "video/mp4",
+        "size": 725617,
+        "created_date": "2026-07-19T14:22:27.042Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/82d5c959-ce73-4d05-ab22-c3cc95fb8915/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/82d5c959-ce73-4d05-ab22-c3cc95fb8915/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858629166Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 725617,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R14.mp4",
+      "id": "c80308d9-30be-4e9a-a361-ba77852e182a",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "41516dbd-95a0-45d5-9791-78a4913d4640",
+        "sha256_hash": "f703b7f139ee606e7744a8dea7cb5571a1c687b81866ac78262f432d3b588e7d",
+        "content_type": "video/mp4",
+        "size": 748348,
+        "created_date": "2026-07-19T14:22:27.066Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c80308d9-30be-4e9a-a361-ba77852e182a/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/c80308d9-30be-4e9a-a361-ba77852e182a/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858636837Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 748348,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R15.mp4",
+      "id": "40d9001f-4b45-4825-8672-43f32ce9e8a0",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "c7253564-9ae2-4e35-b42f-27025cc4f1e0",
+        "sha256_hash": "32486af36e557a07ad6b325f6a3e216b4b8d575d2232ffa8bbc6a77cec00937c",
+        "content_type": "video/mp4",
+        "size": 831933,
+        "created_date": "2026-07-19T14:22:27.359Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/40d9001f-4b45-4825-8672-43f32ce9e8a0/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/40d9001f-4b45-4825-8672-43f32ce9e8a0/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858642997Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 831933,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R16.mp4",
+      "id": "4087cace-c67c-4b69-b7c6-62f492b65a46",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "1e0e581a-6fe4-474c-b791-724667fbdc40",
+        "sha256_hash": "50bc376d9420839bc032a72e8362a53971d423e97c3c844eebb726e8838aca83",
+        "content_type": "video/mp4",
+        "size": 679872,
+        "created_date": "2026-07-19T14:22:27.819Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4087cace-c67c-4b69-b7c6-62f492b65a46/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/4087cace-c67c-4b69-b7c6-62f492b65a46/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858649027Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 679872,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R17.mp4",
+      "id": "6ab1fbad-6a9d-473a-8cf1-1910346cc699",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "2a063fa4-55b5-486d-a9db-03f04e86135e",
+        "sha256_hash": "4ac3932e69f2870b31cbc579f5ec85fc0b3ee5cc269a490506513a9b7e05377f",
+        "content_type": "video/mp4",
+        "size": 773809,
+        "created_date": "2026-07-19T14:22:28.041Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6ab1fbad-6a9d-473a-8cf1-1910346cc699/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6ab1fbad-6a9d-473a-8cf1-1910346cc699/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858655127Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 773809,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R18.mp4",
+      "id": "6a695461-d969-42e2-803b-222c26862206",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "6c765f75-d06b-4d5f-9c24-a49c7afd34a4",
+        "sha256_hash": "19f936b52d3a39a77539ea50f0ba62691a2ecace9b298fda62063a4ed1bdfb10",
+        "content_type": "video/mp4",
+        "size": 721208,
+        "created_date": "2026-07-19T14:22:28.062Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6a695461-d969-42e2-803b-222c26862206/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/6a695461-d969-42e2-803b-222c26862206/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858661137Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 721208,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R19.mp4",
+      "id": "f8a1db0a-61a9-4c13-96ac-e55cb03dfa61",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "6978e039-6fbe-499e-bedf-c5b3a1efcc55",
+        "sha256_hash": "5b8fb22d685ba13c27d2eb62557adfe6e78e24b0255afac942bbaf0cc96ad242",
+        "content_type": "video/mp4",
+        "size": 798620,
+        "created_date": "2026-07-19T14:22:28.084Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f8a1db0a-61a9-4c13-96ac-e55cb03dfa61/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/f8a1db0a-61a9-4c13-96ac-e55cb03dfa61/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858667107Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 798620,
+      "status": "COMPLETED"
+    },
+    {
+      "filename": "PB_S07_R20.mp4",
+      "id": "e6583a0c-ffaa-4c98-b1c6-c20521540cb1",
+      "folder_id": "269ab571-2f41-46d3-9fac-4632563543b5",
+      "content_details": {
+        "id": "f2882391-ab17-48e0-9263-ad17691a1f3b",
+        "sha256_hash": "ee118b8346271f80b5725f36653a83fc5f56da7b2b8380d63b7d23bd2073854c",
+        "content_type": "video/mp4",
+        "size": 602425,
+        "created_date": "2026-07-19T14:22:28.004Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e6583a0c-ffaa-4c98-b1c6-c20521540cb1/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/w5prmmxyt9/files/e6583a0c-ffaa-4c98-b1c6-c20521540cb1/file_viewed",
+        "download_expiry_time": "2126-12-05T22:39:04.858675337Z"
+      },
+      "metrics": {
+        "downloads": 0,
+        "previews": 0
+      },
+      "size": 602425,
+      "status": "COMPLETED"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "available": true,
+      "publish_date": "2026-07-21T09:54:31.047Z"
+    }
+  ],
+  "articles": [],
+  "categories": [
+    {
+      "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720738",
+      "label": "Artificial Intelligence"
+    },
+    {
+      "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720754",
+      "label": "Computer Vision"
+    },
+    {
+      "id": "data.elsevier.com/vocabulary/OmniScience/Concept-192557321",
+      "label": "Biomechanics"
+    },
+    {
+      "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253221925",
+      "label": "Video"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "9f0152cc-84c2-4f0f-bf7c-81bdbf24e200",
+      "name": "Duta Wacana Christian University",
+      "ror_id": "https://ror.org/036agwg70"
+    }
+  ],
+  "metrics": {
+    "views": 0,
+    "file_downloads": 0,
+    "file_previews": 0
+  },
+  "available": true,
+  "method": "1. Recruit participants with resistance-training experience and record anonymized metadata: age, sex, height, body weight, training experience, and relevant fitness certification. Explain the research use of the recordings and obtain consent before recording.\n2. Ask each participant to complete a 15\u201320-minute warm-up consisting of light cardiovascular activity, dynamic mobility exercises, bodyweight squats, and submaximal deadlift sets.\n3. Record the repetitions using the rear camera of an Apple iPhone 13 at 1920 \u00d7 1080 pixels and 30 frames per second. Position the camera at the participant\u2019s side to obtain a sagittal-plane view, at an approximate distance of 2.5 m and a height of 122.5\u2013129.5 cm.\n4. Record three classes: Correct Movement, Rounded Back, and Knees Beyond Toes. Maintain the same plate load across classes for each participant, adapted to individual capacity.\n5. Segment the recordings so that each MP4 file contains one complete repetition, including the starting position, lifting phase, lockout, and lowering phase. Remove inactive segments before and after the repetition.\n6. Inspect each video for body visibility, camera stability, repetition completeness, and consistency with its assigned class. Retain videos that adequately display the shoulder, hip, knee, and ankle regions and represent the intended movement.\n7. Apply video-level labeling and name each file using the class\u2013subject\u2013repetition convention. For example, GB_S01_R01.mp4 represents Correct Movement, Subject 01, Repetition 01. The codes PB and LLK represent Rounded Back and Knees Beyond Toes.\n8. Apply subject-wise splitting. Assign Subjects 01, 02, 03, 05, and 06 to the training subset and Subjects 04 and 07 exclusively to the testing subset.\n9. Read each video sequentially and index every extracted frame, beginning with Frame 1. Preserve the temporal order, source video, data split, and movement label.\n10. Process each frame using MediaPipe Pose to obtain two-dimensional coordinates for the shoulder, hip, knee, and ankle keypoints.\n11. Calculate the knee angle from the hip\u2013knee\u2013ankle keypoints and the hip angle from the shoulder\u2013hipknee keypoints. Calculate the angle formed by points u, v, and p, with v as the vertex, using \n\u03b8 = (180/\u03c0)[atan2(Yp\u2212Yv, Xp\u2212Xv) \u2212 atan2(Yu\u2212Yv, Xu\u2212Xv)]. \nConvert reflex angles greater than 180\u00b0 to interior angles using 360\u00b0\u2212\u03b8. Calculate the back-to-vertical angle from the orientation of the hipshoulder vector relative to the vertical axis.\n12. Store the results in a table containing Split, Label, Video, Frame, Sudut_Lutut, Sudut_Pinggul, and Sudut_Punggung_Vertikal.\n13. Verify selected angle outputs using manual trigonometric calculations. Check the final table for missing values, duplicate rows, and duplicate video\u2013frame combinations. Organize the videos, extracted-angle table, metadata, and documentation according to the repository structure.",
+  "size": 134474469,
+  "owner": {
+    "institution": {
+      "id": "9f0152cc-84c2-4f0f-bf7c-81bdbf24e200",
+      "name": "Duta Wacana Christian University",
+      "ror_id": "https://ror.org/036agwg70"
+    },
+    "contribution": "Conceptualization, Investigation, Methodology, Validation, Writing - original draft",
+    "profile_id": "ac5428e1-1a1d-47cb-9598-6db171c70bbb",
+    "first_name": "Gloria",
+    "last_name": "Virginia",
+    "orcid_id": "0000-0002-1144-6417"
+  },
+  "channel": "WEB",
+  "owner_id": "ac5428e1-1a1d-47cb-9598-6db171c70bbb",
+  "publish_date": "2026-07-21T09:54:31.047Z",
+  "data_licence": {
+    "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+    "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+    "url": "http://creativecommons.org/licenses/by/4.0",
+    "category": "Creative",
+    "short_name": "CC BY 4.0",
+    "full_name": "Creative Commons Attribution 4.0 International"
+  },
+  "related_links": [],
+  "funders": [],
+  "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+  "modified_on": "2026-07-19T14:42:20.641Z",
+  "created_on": "2026-07-19T14:05:32.757Z",
+  "confidential": false,
+  "links": {
+    "view": "https://data.mendeley.com/datasets/w5prmmxyt9"
+  },
+  "repository": {
+    "id": "MENDELEY_DATA",
+    "name": "Mendeley Data"
+  }
+}
